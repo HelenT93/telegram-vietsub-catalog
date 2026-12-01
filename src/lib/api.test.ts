@@ -5,6 +5,7 @@ import {
   getGenres,
   getMovieBySlug,
   getSubtitlingMovies,
+  loadCombos,
   loadMovies,
   resolvePosterUrl,
   searchMovies,
@@ -279,5 +280,58 @@ describe('loadMovies', () => {
       }),
     );
     await expect(loadMovies()).rejects.toThrow('không đúng định dạng');
+  });
+});
+
+const SAMPLE_COMBO = {
+  id: 'combo-a-b',
+  slug: 'combo-a-b',
+  title_vi: 'Combo A + B',
+  synopsis: 'Mua chung 2 bộ.',
+  movie_slugs: ['mua-he-khong-tro-lai', 'quan-ca-phe-cuoi-pho'],
+  display_price_vnd: 50000,
+  price_note: '/combo',
+  updated_at: '2026-12-01',
+};
+
+describe('loadCombos', () => {
+  it('tải combo từ JSON', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => ({ movies: SAMPLE, combos: [SAMPLE_COMBO] }),
+      }),
+    );
+    const combos = await loadCombos();
+    expect(combos).toHaveLength(1);
+    expect(combos[0].display_price_vnd).toBe(50000);
+    expect(combos[0].price_note).toBe('/combo');
+  });
+
+  it('trả về danh sách rỗng khi JSON không có combos', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => ({ movies: SAMPLE }),
+      }),
+    );
+    await expect(loadCombos()).resolves.toEqual([]);
+  });
+
+  it('lọc combo sai định dạng, giữ combo đúng', async () => {
+    vi.stubGlobal(
+      'fetch',
+      vi.fn().mockResolvedValue({
+        ok: true,
+        json: async () => ({
+          movies: SAMPLE,
+          combos: [{ id: 'thieu-truong' }, SAMPLE_COMBO],
+        }),
+      }),
+    );
+    const combos = await loadCombos();
+    expect(combos.map((c) => c.id)).toEqual(['combo-a-b']);
   });
 });

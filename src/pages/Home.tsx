@@ -1,4 +1,5 @@
 import { useMemo, useState } from 'react';
+import ComboCard from '../components/ComboCard';
 import MovieCard from '../components/MovieCard';
 import MovieRow from '../components/MovieRow';
 import {
@@ -22,10 +23,21 @@ const SORT_OPTIONS: { value: SortKey; label: string }[] = [
 ];
 
 export default function Home() {
-  const { movies, loading, error, reload } = useMovies();
+  const { movies, combos, loading, error, reload } = useMovies();
   const [query, setQuery] = useState('');
   const [genre, setGenre] = useState('all');
   const [sort, setSort] = useState<SortKey>('updated');
+
+  // Liên hệ admin trực tiếp (tài khoản của chị). Giữ bot deep link làm
+  // fallback khi chưa cấu hình admin (bot cần backend mới trả lời /start).
+  const adminUsername = (
+    import.meta.env.VITE_ADMIN_USERNAME as string | undefined
+  )
+    ?.replace(/^@/, '')
+    .trim();
+  const botUsername = (import.meta.env.VITE_BOT_USERNAME as string | undefined)
+    ?.replace(/^@/, '')
+    .trim();
 
   const genres = useMemo(() => getGenres(movies), [movies]);
 
@@ -185,6 +197,27 @@ export default function Home() {
                 title="Phim mới cập nhật"
                 movies={sortMovies(movies, 'updated')}
               />
+              {combos.length > 0 && (
+                <section
+                  className="mt-6 px-4 sm:px-6"
+                  aria-label="Combo tiết kiệm"
+                >
+                  <h2 className="text-base font-bold text-white">
+                    Combo tiết kiệm
+                  </h2>
+                  <div className="mt-3 space-y-3">
+                    {combos.map((c) => (
+                      <ComboCard
+                        key={c.id}
+                        combo={c}
+                        movies={movies}
+                        adminUsername={adminUsername}
+                        botUsername={botUsername}
+                      />
+                    ))}
+                  </div>
+                </section>
+              )}
               <MovieRow title="Phim nổi bật" movies={getFeatured(movies)} />
               <MovieRow title="Phim miễn phí" movies={getFreeMovies(movies)} />
               <MovieRow

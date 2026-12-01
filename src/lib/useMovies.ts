@@ -1,17 +1,19 @@
 import { useEffect, useState } from 'react';
-import { loadMovies } from './api';
-import type { Movie } from './types';
+import { loadCatalog } from './api';
+import type { Combo, Movie } from './types';
 
 export interface UseMoviesResult {
   movies: Movie[];
+  combos: Combo[];
   loading: boolean;
   error: string | null;
   reload: () => void;
 }
 
-/** Tải danh mục phim một lần, kèm trạng thái loading / error để UI xử lý. */
+/** Tải danh mục phim + combo một lần, kèm trạng thái loading / error để UI xử lý. */
 export function useMovies(): UseMoviesResult {
   const [movies, setMovies] = useState<Movie[]>([]);
+  const [combos, setCombos] = useState<Combo[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [nonce, setNonce] = useState(0);
@@ -20,9 +22,12 @@ export function useMovies(): UseMoviesResult {
     let cancelled = false;
     setLoading(true);
     setError(null);
-    loadMovies()
-      .then((list) => {
-        if (!cancelled) setMovies(list);
+    loadCatalog()
+      .then((catalog) => {
+        if (!cancelled) {
+          setMovies(catalog.movies);
+          setCombos(catalog.combos);
+        }
       })
       .catch((err: unknown) => {
         if (!cancelled) {
@@ -41,5 +46,5 @@ export function useMovies(): UseMoviesResult {
     };
   }, [nonce]);
 
-  return { movies, loading, error, reload: () => setNonce((n) => n + 1) };
+  return { movies, combos, loading, error, reload: () => setNonce((n) => n + 1) };
 }

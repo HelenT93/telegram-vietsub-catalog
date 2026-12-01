@@ -415,7 +415,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 50000,
+   "display_price_vnd": 40000,
    "episode_released": 0,
    "episode_total": 450,
    "genre": [
@@ -433,7 +433,7 @@
    "synopsis": "Tống Liên, con gái nhà quyền quý, gả cho trạng nguyên Dương Dật rồi bị chồng dồn vào đường cùng, phải nương nhờ Thái phó Lục Cửu Uyên — nghĩa phụ của chồng nàng. Tiền truyện kể lần đầu gặp gỡ thời trẻ của hai người ở Xuân Phong Viên. Kèm hơn 30 ngoại truyện 18+.",
    "title_original": "《夫君是太傅》",
    "title_vi": "Phu Quân Ta Là Thái Phó",
-   "updated_at": "2026-11-26",
+   "updated_at": "2026-12-01",
    "seasons": 1,
    "is_adult": true,
    "leads": "Lục Cửu Uyên × Tống Liên"
@@ -881,6 +881,21 @@
    "updated_at": "2026-12-01",
    "seasons": 3,
    "leads": "Lục Ly × Tô Tiểu Tiểu"
+  }
+ ],
+ "combos": [
+  {
+   "id": "combo-quyen-than-phu-quan-thai-pho",
+   "slug": "combo-quyen-than-phu-quan-thai-pho",
+   "title_vi": "Combo: Quyền Thần Là Người Trong Lòng Ta + Phu Quân Ta Là Thái Phó",
+   "synopsis": "Mua chung 2 bộ: Quyền Thần Là Người Trong Lòng Ta (20.000 ₫/bộ) + Phu Quân Ta Là Thái Phó (40.000 ₫/bộ). Giá lẻ 60.000 ₫ — mua combo chỉ 50.000 ₫.",
+   "movie_slugs": [
+    "quyen-than-la-nguoi-trong-long-ta",
+    "phu-quan-ta-la-thai-pho"
+   ],
+   "display_price_vnd": 50000,
+   "price_note": "/combo",
+   "updated_at": "2026-12-01"
   }
  ]
 }

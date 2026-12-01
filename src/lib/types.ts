@@ -38,3 +38,22 @@ export interface Movie {
 }
 
 export type SortKey = 'updated' | 'title' | 'episodes';
+
+/**
+ * Combo mua chung nhiều bộ với giá ưu đãi (vd 2 bộ 60.000 ₫ lẻ -> 50.000 ₫/combo).
+ * Không phải 1 bộ phim: không có poster riêng, số tập hay trạng thái — thẻ combo
+ * dùng poster của các phim trong combo và tính tiền tiết kiệm từ giá lẻ của chúng.
+ */
+export interface Combo {
+  id: string;
+  slug: string;
+  title_vi: string;
+  synopsis: string;
+  /** Slug các phim trong combo, theo thứ tự hiển thị. */
+  movie_slugs: string[];
+  /** Giá combo (VND). */
+  display_price_vnd: number;
+  /** Hậu tố giá, vd "/combo". */
+  price_note?: string | null;
+  updated_at: string;
+}

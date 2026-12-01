@@ -4,8 +4,8 @@
  * của window.Telegram.WebApp trước khi gọi, và có fallback trình duyệt thường.
  */
 
-import { formatPriceLabel } from './format';
-import type { Movie } from './types';
+import { formatPrice, formatPriceLabel } from './format';
+import type { Combo, Movie } from './types';
 
 export interface TelegramWebApp {
   ready: () => void;
@@ -91,6 +91,23 @@ export function buildAdminContactUrl(
 ): string {
   const price = formatPriceLabel(movie);
   const text = `Chào admin, mình muốn xem phim "${movie.title_vi}" (Mã phim: ${movie.id}) — Giá tham khảo: ${price}.`;
+  return `https://t.me/${username}?text=${encodeURIComponent(text)}`;
+}
+
+/**
+ * Link mở chat với admin để mua combo, kèm sẵn tên combo + mã combo + giá
+ * trong ô nhập tin nhắn — người xem chỉ cần bấm gửi, không phải gõ tay.
+ */
+export function buildComboAdminContactUrl(
+  username: string,
+  combo: Pick<Combo, 'id' | 'title_vi' | 'display_price_vnd' | 'price_note'>,
+): string {
+  const note =
+    combo.price_note && combo.price_note.trim() !== ''
+      ? combo.price_note
+      : '/combo';
+  const price = `${formatPrice(combo.display_price_vnd)}${note}`;
+  const text = `Chào admin, mình muốn mua combo "${combo.title_vi}" (Mã combo: ${combo.id}) — Giá tham khảo: ${price}.`;
   return `https://t.me/${username}?text=${encodeURIComponent(text)}`;
 }
 

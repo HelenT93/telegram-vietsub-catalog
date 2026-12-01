@@ -1,7 +1,7 @@
 import { normalizeSearchText } from './format';
-import type { Movie, SortKey } from './types';
+import type { Combo, Movie, SortKey } from './types';
 
-export type { Movie, SortKey };
+export type { Combo, Movie, SortKey };
 
 /**
  * Data layer — Phase 2 dùng file JSON tĩnh tại public/data/movies.json.
@@ -11,6 +11,7 @@ export type { Movie, SortKey };
 
 export interface MoviesPayload {
   movies: Movie[];
+  combos?: Combo[];
 }
 
 /**
@@ -46,7 +47,28 @@ function isMovie(value: unknown): value is Movie {
   );
 }
 
-export async function loadMovies(): Promise<Movie[]> {
+function isCombo(value: unknown): value is Combo {
+  if (typeof value !== 'object' || value === null) return false;
+  const c = value as Record<string, unknown>;
+  return (
+    typeof c.id === 'string' &&
+    typeof c.slug === 'string' &&
+    typeof c.title_vi === 'string' &&
+    typeof c.synopsis === 'string' &&
+    Array.isArray(c.movie_slugs) &&
+    c.movie_slugs.every((s) => typeof s === 'string') &&
+    typeof c.display_price_vnd === 'number' &&
+    typeof c.updated_at === 'string'
+  );
+}
+
+export interface Catalog {
+  movies: Movie[];
+  combos: Combo[];
+}
+
+/** Tải 1 lần cả phim + combo từ cùng 1 file JSON (hoặc API sau này). */
+export async function loadCatalog(): Promise<Catalog> {
   const base = import.meta.env.VITE_API_BASE_URL as string | undefined;
   const url = base
     ? `${base.replace(/\/$/, '')}/api/movies`
@@ -66,10 +88,25 @@ export async function loadMovies(): Promise<Movie[]> {
   if (movies.length === 0 && list.length > 0) {
     throw new Error('Dữ liệu phim không đúng định dạng');
   }
-  return movies.map((m) => ({
-    ...m,
-    poster_url: resolvePosterUrl(m.poster_url),
-  }));
+  const rawCombos: unknown = Array.isArray(data)
+    ? []
+    : ((data as MoviesPayload | null)?.combos ?? []);
+  const combos = Array.isArray(rawCombos) ? rawCombos.filter(isCombo) : [];
+  return {
+    movies: movies.map((m) => ({
+      ...m,
+      poster_url: resolvePosterUrl(m.poster_url),
+    })),
+    combos,
+  };
+}
+
+export async function loadMovies(): Promise<Movie[]> {
+  return (await loadCatalog()).movies;
+}
+
+export async function loadCombos(): Promise<Combo[]> {
+  return (await loadCatalog()).combos;
 }
 
 export function getMovieBySlug(movies: Movie[], slug: string): Movie | undefined {

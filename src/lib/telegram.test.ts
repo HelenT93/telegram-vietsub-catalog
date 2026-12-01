@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { buildAdminContactUrl } from './telegram';
+import { buildAdminContactUrl, buildComboAdminContactUrl } from './telegram';
 
 const paidMovie = {
   id: 'vong-nha-xuan-tham',
@@ -38,6 +38,24 @@ describe('buildAdminContactUrl', () => {
     expect(url).toContain('%'); // có ký tự đã mã hoá
     expect(new URL(url).searchParams.get('text')).toContain(
       'Vọng Nhạ Xuân Thâm',
+    );
+  });
+});
+
+describe('buildComboAdminContactUrl', () => {
+  it('gắn sẵn tên combo, mã combo và giá /combo vào ?text=', () => {
+    const url = new URL(
+      buildComboAdminContactUrl('nhatlosinhhoa', {
+        id: 'combo-quyen-than-phu-quan-thai-pho',
+        title_vi:
+          'Combo: Quyền Thần Là Người Trong Lòng Ta + Phu Quân Ta Là Thái Phó',
+        display_price_vnd: 50000,
+        price_note: '/combo',
+      }),
+    );
+    expect(url.origin + url.pathname).toBe('https://t.me/nhatlosinhhoa');
+    expect(url.searchParams.get('text')).toBe(
+      'Chào admin, mình muốn mua combo "Combo: Quyền Thần Là Người Trong Lòng Ta + Phu Quân Ta Là Thái Phó" (Mã combo: combo-quyen-than-phu-quan-thai-pho) — Giá tham khảo: 50.000 ₫/combo.',
     );
   });
 });
