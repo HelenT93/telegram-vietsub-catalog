@@ -429,8 +429,8 @@
    "public_url": null,
    "published_at": "2026-11-16",
    "slug": "phu-quan-ta-la-thai-pho",
-   "status": "subtitling",
-   "synopsis": "Tống Liên, con gái nhà quyền quý, gả cho trạng nguyên Dương Dật rồi bị chồng dồn vào đường cùng, phải nương nhờ Thái phó Lục Cửu Uyên — nghĩa phụ của chồng nàng. Tiền truyện kể lần đầu gặp gỡ thời trẻ của hai người ở Xuân Phong Viên. Kèm hơn 30 ngoại truyện 18+.",
+   "status": "completed",
+   "synopsis": "Tống Liên, con gái nhà quyền quý, gả cho trạng nguyên Dương Dật rồi bị chồng dồn vào đường cùng, phải nương nhờ Thái phó Lục Cửu Uyên — nghĩa phụ của chồng nàng. Tiền truyện kể lần đầu gặp gỡ thời trẻ của hai người ở Xuân Phong Viên. Kèm gần 30 ngoại truyện uncut 18+.",
    "title_original": "《夫君是太傅》",
    "title_vi": "Phu Quân Ta Là Thái Phó",
    "updated_at": "2026-12-01",
@@ -518,7 +518,7 @@
    "slug": "phu-nang-1-lan",
    "title_vi": "Phụ Nàng 1 Lần",
    "title_original": "《负她一场，守岁千霜》",
-   "synopsis": "Thẩm Thanh Qua mồ côi vì cha nàng hy sinh cứu Vương gia Tạ Mẫn. Chàng cưới nàng để trả ơn, miệng nói trong lòng đã có người khác — nhưng ở bên nhau ngày ngày, lại động lòng lúc nào không hay.",
+   "synopsis": "Bộ gồm 5 mùa, đang cập nhập. Thẩm Thanh Qua mồ côi vì cha nàng hy sinh cứu Vương gia Tạ Mẫn. Chàng cưới nàng để trả ơn, miệng nói trong lòng đã có người khác — nhưng ở bên nhau ngày ngày, lại động lòng lúc nào không hay.",
    "poster_url": "/posters/poster-phu-nang-1-lan.webp",
    "genre": [
     "Cổ trang",
@@ -526,7 +526,7 @@
    ],
    "episode_total": 485,
    "episode_released": 290,
-   "seasons": 3,
+   "seasons": 5,
    "status": "ongoing",
    "access_type": "paid",
    "display_price_vnd": 35000,
@@ -536,7 +536,7 @@
    "is_featured": false,
    "public_url": null,
    "published_at": "2026-11-16",
-   "updated_at": "2026-11-26"
+   "updated_at": "2026-12-01"
   },
   {
    "access_type": "paid",

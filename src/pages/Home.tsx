@@ -252,11 +252,9 @@ export default function Home() {
       <footer className="mt-10 px-4 text-center text-xs text-slate-500 sm:px-6">
         <p>
           Niên Khai Tố Cẩm - Nhất Lộ Sinh Hoa · Kho Phim Vietsub · Cập nhật
-          gần nhất:{' '}
+          gần nhất:&nbsp;
           {movies.length > 0
-            ? formatDate(
-                sortMovies(movies, 'updated')[0].updated_at,
-              )
+            ? formatDate(sortMovies(movies, 'updated')[0].updated_at)
             : '—'}
         </p>
       </footer>
