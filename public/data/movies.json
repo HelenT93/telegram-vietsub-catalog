@@ -857,6 +857,30 @@
    "updated_at": "2026-11-27",
    "seasons": 1,
    "is_adult": true
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 181,
+   "episode_total": 181,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "quyen-than-la-nguoi-trong-long-ta",
+   "is_featured": false,
+   "poster_url": "/posters/poster-quyen-than-la-nguoi-trong-long-ta.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-01",
+   "slug": "quyen-than-la-nguoi-trong-long-ta",
+   "status": "ongoing",
+   "synopsis": "Tô Tiểu Tiểu gả cho trạng nguyên hàn môn Dương Dật, ngày cưới nhận thư hòa ly rồi bước vào thế giới của Thái phó Lục Ly — quyền thần khuynh triều, cũng là người nắm giữ trái tim nàng. Mùa 3 (Xuân Phong Viên) dự kiến lên sóng 15/12.",
+   "title_original": "《权臣是我心上人》",
+   "title_vi": "Quyền Thần Là Người Trong Lòng Ta",
+   "updated_at": "2026-12-01",
+   "seasons": 3,
+   "leads": "Lục Ly × Tô Tiểu Tiểu"
   }
  ]
 }
