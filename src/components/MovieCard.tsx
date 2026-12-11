@@ -25,18 +25,22 @@ export default function MovieCard({ movie }: { movie: Movie }) {
           loading="lazy"
           className="h-full w-full object-cover transition duration-300 group-hover:scale-105"
         />
-        <span
-          className={`absolute left-2 top-2 rounded-full px-2 py-0.5 text-[11px] font-semibold ${STATUS_STYLES[movie.status]}`}
-        >
-          {statusLabel(movie.status)}
-        </span>
-        <span
-          className={`absolute right-2 top-2 rounded-full px-2 py-0.5 text-[11px] font-bold ${
-            free ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white'
-          }`}
-        >
-          {free ? 'MIỄN PHÍ' : formatPriceLabel(movie)}
-        </span>
+        {/* Trên màn hình hẹp 2 viên xếp dọc (tránh chồng lên nhau);
+            từ sm trở lên giữ nguyên 1 hàng: trạng thái trái, giá phải. */}
+        <div className="absolute inset-x-2 top-2 flex flex-col items-start gap-1 sm:flex-row sm:items-center sm:justify-between">
+          <span
+            className={`rounded-full px-2 py-0.5 text-[11px] font-semibold ${STATUS_STYLES[movie.status]}`}
+          >
+            {statusLabel(movie.status)}
+          </span>
+          <span
+            className={`rounded-full px-2 py-0.5 text-[11px] font-bold ${
+              free ? 'bg-emerald-500 text-white' : 'bg-rose-500 text-white'
+            }`}
+          >
+            {free ? 'MIỄN PHÍ' : formatPriceLabel(movie)}
+          </span>
+        </div>
       </div>
       <div className="p-2.5">
         <h3 className="line-clamp-1 text-sm font-semibold text-white">
