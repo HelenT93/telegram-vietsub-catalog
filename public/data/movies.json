@@ -1104,6 +1104,55 @@
     "updated_at": "2026-12-12",
     "seasons": 1,
     "leads": "An Ngư × Thập Thất"
+  },
+  {
+    "access_type": "paid",
+    "display_price_vnd": 25000,
+    "episode_released": 0,
+    "episode_total": 30,
+    "genre": [
+      "Cổ trang",
+      "Tình cảm"
+    ],
+    "id": "quyen-than-chuong-tam-duong",
+    "is_featured": false,
+    "poster_url": "/posters/poster-quyen-than-chuong-tam-duong.webp",
+    "price_note": null,
+    "public_url": null,
+    "published_at": "2026-12-12",
+    "slug": "quyen-than-chuong-tam-duong",
+    "status": "ongoing",
+    "synopsis": "Đại Tư Mã quyền khuynh triều dã đem lòng yêu Đường Đường — nàng đã làm vợ người ta một năm, chàng đã có vị hôn thê — và quyết cướp nàng về tay. Một mối tình cưỡng ép đầy giằng xé.",
+    "title_original": "《权臣的掌心棠》",
+    "title_vi": "Quyền Thần Chưởng Tâm Đường",
+    "updated_at": "2026-12-12",
+    "seasons": 1,
+    "leads": "Đại Tư Mã × Đường Đường",
+    "is_adult": true
+  },
+  {
+    "access_type": "paid",
+    "display_price_vnd": 10000,
+    "episode_released": 125,
+    "episode_total": 125,
+    "genre": [
+      "Cổ trang",
+      "Tình cảm"
+    ],
+    "id": "tho-phi-vuong-phi",
+    "is_featured": false,
+    "poster_url": "/posters/poster-tho-phi-vuong-phi.webp",
+    "price_note": null,
+    "public_url": null,
+    "published_at": "2026-12-12",
+    "slug": "tho-phi-vuong-phi",
+    "status": "completed",
+    "synopsis": "Nữ trại chủ Thanh Phong Trại Tống Thanh Mi nhặt được Lạc Yến An mất trí nhớ về làm phu quân. Sau khi sinh con gái Bí Ngô, nàng bỏ trốn; chàng tìm kiếm suốt 6 năm; đoàn tụ, rửa oan, cùng nhau nuôi con.",
+    "title_original": "《土匪王妃，绝非善类》",
+    "title_vi": "Thổ Phỉ Vương Phi",
+    "updated_at": "2026-12-12",
+    "seasons": 1,
+    "leads": "Tống Thanh Mi × Lạc Yến An"
   }
  ],
  "combos": [
