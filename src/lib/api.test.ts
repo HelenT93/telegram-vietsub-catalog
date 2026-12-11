@@ -1,6 +1,7 @@
 import { afterEach, describe, expect, it, vi } from 'vitest';
 import {
   filterByGenre,
+  getAdultMovies,
   getFreeMovies,
   getGenres,
   getMovieBySlug,
@@ -166,6 +167,12 @@ describe('section helpers', () => {
     expect(getSubtitlingMovies(SAMPLE).map((m) => m.slug)).toEqual([
       'quan-ca-phe-cuoi-pho',
       'hanh-tinh-lang-quen',
+    ]);
+  });
+
+  it('getAdultMovies chỉ lấy phim gắn 18+', () => {
+    expect(getAdultMovies(SAMPLE).map((m) => m.slug)).toEqual([
+      'quan-ca-phe-cuoi-pho',
     ]);
   });
 

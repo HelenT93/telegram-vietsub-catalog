@@ -167,3 +167,8 @@ export function getFreeMovies(movies: Movie[]): Movie[] {
 export function getSubtitlingMovies(movies: Movie[]): Movie[] {
   return movies.filter((m) => m.episode_released < m.episode_total);
 }
+
+/** Phim 18+ / 21+ = phim gắn cờ is_adult (badge 18+ mặc định, 21+ khi có age_rating). */
+export function getAdultMovies(movies: Movie[]): Movie[] {
+  return movies.filter((m) => m.is_adult);
+}

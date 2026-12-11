@@ -4,6 +4,7 @@ import MovieCard from '../components/MovieCard';
 import MovieRow from '../components/MovieRow';
 import {
   filterByGenre,
+  getAdultMovies,
   getFeatured,
   getFreeMovies,
   getGenres,
@@ -220,6 +221,10 @@ export default function Home() {
               )}
               <MovieRow title="Phim nổi bật" movies={getFeatured(movies)} />
               <MovieRow title="Phim miễn phí" movies={getFreeMovies(movies)} />
+              <MovieRow
+                title="Phim 18+ · 21+"
+                movies={getAdultMovies(movies)}
+              />
               <MovieRow
                 title="Phim đang Vietsub"
                 movies={getSubtitlingMovies(movies)}
