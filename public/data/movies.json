@@ -658,7 +658,8 @@
    "is_featured": false,
    "public_url": null,
    "published_at": "2026-11-22",
-   "updated_at": "2026-11-22"
+   "updated_at": "2026-11-22",
+   "is_adult": true
   },
   {
    "id": "co-ngu-quy-yen",
@@ -1028,6 +1029,81 @@
     "seasons": 1,
     "leads": "Lâu Kiêu × Giản Hoan",
     "is_adult": true
+  },
+  {
+    "access_type": "paid",
+    "display_price_vnd": 25000,
+    "episode_released": 0,
+    "episode_total": 151,
+    "genre": [
+      "Cổ trang",
+      "Tình cảm"
+    ],
+    "id": "kieu-nhan-hau-phu",
+    "is_featured": false,
+    "poster_url": "/posters/poster-kieu-nhan-hau-phu.webp",
+    "price_note": null,
+    "public_url": null,
+    "published_at": "2026-12-12",
+    "slug": "kieu-nhan-hau-phu",
+    "status": "ongoing",
+    "synopsis": "Khương Cẩm xuyên vào truyện, thành phu nhân Hầu phủ — chồng Tiêu Vân Hạc giả chết rồi đưa bạch nguyệt quang Sở Vận Nhi về nhà, tiểu thúc Tiêu Loan cũng dây dưa với nàng. Một mình nàng xoay xở giữa ba người đàn ông trong Hầu phủ đầy toan tính.",
+    "title_original": "《侯府娇颜》",
+    "title_vi": "Kiều Nhan Hầu Phủ",
+    "updated_at": "2026-12-12",
+    "seasons": 3,
+    "leads": "Khương Cẩm × Tiêu Vân Hạc × Tiêu Loan",
+    "is_adult": true
+  },
+  {
+    "access_type": "paid",
+    "display_price_vnd": 30000,
+    "episode_released": 0,
+    "episode_total": 0,
+    "genre": [
+      "Cổ trang",
+      "Tình cảm"
+    ],
+    "id": "yen-tram-to-nhuyen",
+    "is_featured": false,
+    "poster_url": "/posters/poster-yen-tram-to-nhuyen.webp",
+    "price_note": null,
+    "public_url": null,
+    "published_at": "2026-12-12",
+    "slug": "yen-tram-to-nhuyen",
+    "status": "ongoing",
+    "synopsis": "Tô Nhuyễn xuyên thành pháo hôi trong truyện, phải tránh xa phản diện Yến Trầm — Chiêu Vương lạnh lùng với cả thiên hạ. Ai ngờ chàng chỉ riêng với nàng là dính người không dứt, cứ bám lấy nàng đòi ôm.",
+    "title_original": "《穿成炮灰后：不是反派吗？怎么要抱抱》",
+    "title_vi": "Chẳng Phải Phản Diện Sao? Sao Lại Đòi Ôm?",
+    "updated_at": "2026-12-12",
+    "seasons": 11,
+    "leads": "Yến Trầm × Tô Nhuyễn",
+    "is_adult": true
+  },
+  {
+    "access_type": "free",
+    "display_price_vnd": null,
+    "episode_released": 50,
+    "episode_total": 50,
+    "genre": [
+      "Hiện đại",
+      "Cổ trang",
+      "Tình cảm"
+    ],
+    "id": "du-mot-am-ve-tu-co-dai-ve",
+    "is_featured": false,
+    "poster_url": "/posters/poster-du-mot-am-ve-tu-co-dai-ve.webp",
+    "price_note": null,
+    "public_url": "https://t.me/+r8ZHHwuKSqxkNGVl",
+    "published_at": "2026-12-12",
+    "slug": "du-mot-am-ve-tu-co-dai-ve",
+    "status": "completed",
+    "synopsis": "簪娘安渔 đọc tiểu thuyết, thương cho ám vệ Thập Thất có kết cục thê thảm. Một đêm xuyên không, nàng lẻn vào địa lao chăm sóc chàng đầy thương tích; khi cả hai rơi xuống vực, nàng đưa chàng cùng trở về hiện đại — ám vệ từng sống trong bóng tối cuối cùng cũng có một đời bình yên.",
+    "title_original": "《从古代拐回一个暗卫》",
+    "title_vi": "Dụ Một Ám Vệ Từ Cổ Đại Về",
+    "updated_at": "2026-12-12",
+    "seasons": 1,
+    "leads": "An Ngư × Thập Thất"
   }
  ],
  "combos": [
