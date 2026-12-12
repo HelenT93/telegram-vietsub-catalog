@@ -813,7 +813,7 @@
   {
    "access_type": "free",
    "display_price_vnd": null,
-   "episode_released": 0,
+   "episode_released": 120,
    "episode_total": 120,
    "genre": [
     "Hiện đại",
@@ -826,11 +826,11 @@
    "public_url": "https://t.me/+32TkK5uRk_tkMzA1",
    "published_at": "2026-11-27",
    "slug": "cao-nguyen-trien-tinh",
-   "status": "subtitling",
+   "status": "completed",
    "synopsis": "Tống Chiêu gặp Gia Thố, chủ homestay người Tạng ở Khang Định — chuyện tình hiện đại ngọt ngào, không ngược.",
    "title_original": "《高原缠情》",
    "title_vi": "Cao Nguyên Triền Tình",
-   "updated_at": "2026-11-27",
+   "updated_at": "2026-12-12",
    "seasons": 1,
    "leads": "Tống Chiêu × Gia Thố",
    "is_adult": false
