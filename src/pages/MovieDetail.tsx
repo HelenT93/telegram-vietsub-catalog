@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
-import { getMovieBySlug } from '../lib/api';
-import { episodeCountLabel, formatPriceLabel, seasonLabel, statusLabel } from '../lib/format';
+import { getMovieBySlug, isInMembership } from '../lib/api';
+import { episodeCountLabel, formatPrice, formatPriceLabel, seasonLabel, statusLabel } from '../lib/format';
 import {
   buildAdminContactUrl,
   getWebApp,
@@ -20,10 +20,13 @@ const STATUS_STYLES: Record<string, string> = {
 export default function MovieDetail() {
   const { slug } = useParams<{ slug: string }>();
   const navigate = useNavigate();
-  const { movies, loading, error, reload } = useMovies();
+  const { movies, membership, loading, error, reload } = useMovies();
   const [notice, setNotice] = useState<string | null>(null);
 
   const movie = slug ? getMovieBySlug(movies, slug) : undefined;
+  const inMembership = movie
+    ? isInMembership(movie.slug, membership)
+    : false;
   // Liên hệ admin trực tiếp (tài khoản của chị). Giữ bot deep link làm
   // fallback khi chưa cấu hình admin (bot cần backend mới trả lời /start).
   const adminUsername = (
@@ -158,6 +161,11 @@ export default function MovieDetail() {
                 >
                   {statusLabel(movie.status)}
                 </span>
+                {inMembership && (
+                  <span className="rounded-full bg-violet-600/25 px-2.5 py-1 text-xs font-bold text-violet-300">
+                    Trong gói Member
+                  </span>
+                )}
                 {movie.genre.map((g) => (
                   <span
                     key={g}
@@ -206,6 +214,32 @@ export default function MovieDetail() {
               {movie.synopsis}
             </p>
           </section>
+
+          {inMembership && membership && (
+            <div
+              className="mt-5 rounded-xl border border-violet-500/40 bg-violet-600/10 p-4"
+              role="status"
+            >
+              <p className="text-sm font-bold text-white">
+                👑 Phim này nằm trong {membership.name}
+              </p>
+              <p className="mt-1 text-sm text-slate-300">
+                {formatPrice(membership.price_monthly_vnd)}/tháng — xem không
+                giới hạn {membership.movie_slugs.length} bộ không 18+ (trị
+                giá mua lẻ {formatPrice(membership.retail_total_vnd)}).
+              </p>
+              <button
+                type="button"
+                onClick={() => {
+                  hapticLight();
+                  openTelegramLink(membership.bot_deep_link);
+                }}
+                className="mt-3 w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-violet-500"
+              >
+                Đăng ký gói Member
+              </button>
+            </div>
+          )}
 
           {notice && (
             <div

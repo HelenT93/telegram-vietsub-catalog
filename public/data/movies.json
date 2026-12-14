@@ -1169,5 +1169,37 @@
    "price_note": "/combo",
    "updated_at": "2026-12-01"
   }
- ]
+ ],
+ "membership": {
+  "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
+  "id": "goi-member-khong-18",
+  "movie_slugs": [
+   "phu-nang-1-lan",
+   "hoa-dan-xuan-quy",
+   "co-lang-quan-thinh-tu-trong",
+   "hoa-bich-ep-ta-lam-yeu-the",
+   "gap-duong-moi-biet-thiep",
+   "thuyen-co-vuot-mua",
+   "quyen-than-la-nguoi-trong-long-ta",
+   "tam-y-chang-khong-the-giau",
+   "vi-nang-ma-noi",
+   "nha-hoan-nghich-tap",
+   "huong-trong-man-truong-mua-2",
+   "do-quan-tam",
+   "nhat-van-khuynh-tam",
+   "son-ha-va-nang-ta-deu-muon",
+   "tho-phi-vuong-phi"
+  ],
+  "name": "Gói Member Không 18+",
+  "price_monthly_vnd": 33000,
+  "retail_total_vnd": 265000,
+  "rules": {
+   "adult_excluded": true,
+   "expire_revokes_access": true,
+   "new_movie_retail_first_weeks": 2,
+   "prior_purchase_credit_max_months": 3,
+   "prior_purchase_credit_vnd_per_month": 33000
+  },
+  "updated_at": "2026-12-14"
+ }
 }

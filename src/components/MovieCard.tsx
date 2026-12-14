@@ -9,7 +9,14 @@ const STATUS_STYLES: Record<Movie['status'], string> = {
   subtitling: 'bg-amber-500/20 text-amber-300',
 };
 
-export default function MovieCard({ movie }: { movie: Movie }) {
+export default function MovieCard({
+  movie,
+  inMembership = false,
+}: {
+  movie: Movie;
+  /** Phim nằm trong gói Member Không 18+ — hiện nhãn violet dưới thẻ. */
+  inMembership?: boolean;
+}) {
   const free = movie.access_type === 'free';
   return (
     <Link
@@ -58,6 +65,13 @@ export default function MovieCard({ movie }: { movie: Movie }) {
           {seasonLabel(movie)} ·{' '}
           {episodeCountLabel(movie)}
         </p>
+        {inMembership && (
+          <p className="mt-1.5">
+            <span className="rounded-full bg-violet-600/25 px-2 py-0.5 text-[11px] font-bold text-violet-300">
+              Trong gói Member
+            </span>
+          </p>
+        )}
       </div>
     </Link>
   );

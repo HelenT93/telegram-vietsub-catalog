@@ -1,7 +1,7 @@
 import { normalizeSearchText } from './format';
-import type { Combo, Movie, SortKey } from './types';
+import type { Combo, Membership, Movie, SortKey } from './types';
 
-export type { Combo, Movie, SortKey };
+export type { Combo, Membership, Movie, SortKey };
 
 /**
  * Data layer — Phase 2 dùng file JSON tĩnh tại public/data/movies.json.
@@ -12,6 +12,7 @@ export type { Combo, Movie, SortKey };
 export interface MoviesPayload {
   movies: Movie[];
   combos?: Combo[];
+  membership?: Membership;
 }
 
 /**
@@ -62,9 +63,26 @@ function isCombo(value: unknown): value is Combo {
   );
 }
 
+function isMembership(value: unknown): value is Membership {
+  if (typeof value !== 'object' || value === null) return false;
+  const m = value as Record<string, unknown>;
+  return (
+    typeof m.id === 'string' &&
+    typeof m.name === 'string' &&
+    typeof m.price_monthly_vnd === 'number' &&
+    Array.isArray(m.movie_slugs) &&
+    m.movie_slugs.every((s) => typeof s === 'string') &&
+    typeof m.retail_total_vnd === 'number' &&
+    typeof m.bot_deep_link === 'string' &&
+    typeof m.updated_at === 'string'
+  );
+}
+
 export interface Catalog {
   movies: Movie[];
   combos: Combo[];
+  /** Gói Member Không 18+; null khi file JSON chưa có mục membership. */
+  membership: Membership | null;
 }
 
 /** Tải 1 lần cả phim + combo từ cùng 1 file JSON (hoặc API sau này). */
@@ -92,12 +110,17 @@ export async function loadCatalog(): Promise<Catalog> {
     ? []
     : ((data as MoviesPayload | null)?.combos ?? []);
   const combos = Array.isArray(rawCombos) ? rawCombos.filter(isCombo) : [];
+  const rawMembership: unknown = Array.isArray(data)
+    ? undefined
+    : (data as MoviesPayload | null)?.membership;
+  const membership = isMembership(rawMembership) ? rawMembership : null;
   return {
     movies: movies.map((m) => ({
       ...m,
       poster_url: resolvePosterUrl(m.poster_url),
     })),
     combos,
+    membership,
   };
 }
 
@@ -171,4 +194,25 @@ export function getSubtitlingMovies(movies: Movie[]): Movie[] {
 /** Phim 18+ / 21+ = phim gắn cờ is_adult (badge 18+ mặc định, 21+ khi có age_rating). */
 export function getAdultMovies(movies: Movie[]): Movie[] {
   return movies.filter((m) => m.is_adult);
+}
+
+/** Phim có nằm trong gói Member Không 18+ không (so theo slug). */
+export function isInMembership(
+  slug: string,
+  membership: Membership | null,
+): boolean {
+  if (!membership) return false;
+  return membership.movie_slugs.includes(slug);
+}
+
+/** Các phim trong gói Member, giữ đúng thứ tự slug trong dữ liệu gói. */
+export function getMembershipMovies(
+  movies: Movie[],
+  membership: Membership | null,
+): Movie[] {
+  if (!membership) return [];
+  const bySlug = new Map(movies.map((m) => [m.slug, m]));
+  return membership.movie_slugs
+    .map((slug) => bySlug.get(slug))
+    .filter((m): m is Movie => m !== undefined);
 }

@@ -7,10 +7,13 @@ export default function MovieRow({
   title,
   movies,
   emptyText,
+  membershipSlugs,
 }: {
   title: string;
   movies: Movie[];
   emptyText?: string;
+  /** Slug các phim trong gói Member — thẻ của phim đó hiện nhãn "Trong gói Member". */
+  membershipSlugs?: ReadonlySet<string>;
 }) {
   const trackRef = useRef<HTMLDivElement>(null);
   const [canLeft, setCanLeft] = useState(false);
@@ -52,7 +55,11 @@ export default function MovieRow({
           className="no-scrollbar mt-3 flex gap-3 overflow-x-auto px-4 pb-1 sm:px-6"
         >
           {movies.map((m) => (
-            <MovieCard key={m.id} movie={m} />
+            <MovieCard
+              key={m.id}
+              movie={m}
+              inMembership={membershipSlugs?.has(m.slug) ?? false}
+            />
           ))}
         </div>
         {canLeft && (

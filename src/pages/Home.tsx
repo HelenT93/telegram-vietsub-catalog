@@ -8,12 +8,13 @@ import {
   getFeatured,
   getFreeMovies,
   getGenres,
+  getMembershipMovies,
   getSubtitlingMovies,
   searchMovies,
   sortMovies,
 } from '../lib/api';
-import { formatDate } from '../lib/format';
-import { isTelegram } from '../lib/telegram';
+import { formatDate, formatPrice } from '../lib/format';
+import { hapticLight, isTelegram, openTelegramLink } from '../lib/telegram';
 import type { SortKey } from '../lib/types';
 import { useMovies } from '../lib/useMovies';
 
@@ -24,7 +25,7 @@ const SORT_OPTIONS: { value: SortKey; label: string }[] = [
 ];
 
 export default function Home() {
-  const { movies, combos, loading, error, reload } = useMovies();
+  const { movies, combos, membership, loading, error, reload } = useMovies();
   const [query, setQuery] = useState('');
   const [genre, setGenre] = useState('all');
   const [sort, setSort] = useState<SortKey>('updated');
@@ -49,6 +50,20 @@ export default function Home() {
   }, [movies, query, genre, sort]);
 
   const isSearching = query.trim() !== '' || genre !== 'all';
+
+  const membershipSlugs = useMemo(
+    () => new Set(membership?.movie_slugs ?? []),
+    [membership],
+  );
+  const membershipMovies = useMemo(
+    () => getMembershipMovies(movies, membership),
+    [movies, membership],
+  );
+
+  const handleMembership = () => {
+    hapticLight();
+    if (membership) openTelegramLink(membership.bot_deep_link);
+  };
 
   return (
     <div className="mx-auto min-h-screen w-full max-w-3xl pb-32">
@@ -187,16 +202,55 @@ export default function Home() {
               ) : (
                 <div className="mt-3 flex flex-wrap gap-3">
                   {filtered.map((m) => (
-                    <MovieCard key={m.id} movie={m} />
+                    <MovieCard
+                      key={m.id}
+                      movie={m}
+                      inMembership={membershipSlugs.has(m.slug)}
+                    />
                   ))}
                 </div>
               )}
             </section>
           ) : (
             <>
+              {membership && (
+                <section
+                  className="mx-4 mt-6 rounded-xl bg-violet-600/15 p-4 ring-1 ring-violet-500/40 sm:mx-6"
+                  aria-label="Gói Member Không 18+"
+                >
+                  <p className="text-xs font-bold tracking-wide text-violet-300">
+                    👑 {membership.name}
+                  </p>
+                  <p className="mt-1 text-lg font-bold text-white">
+                    {formatPrice(membership.price_monthly_vnd)}/tháng
+                  </p>
+                  <p className="mt-1 text-sm text-slate-300">
+                    Xem không giới hạn {membership.movie_slugs.length} bộ
+                    không 18+ — trị giá mua lẻ{' '}
+                    {formatPrice(membership.retail_total_vnd)}.
+                  </p>
+                  <button
+                    type="button"
+                    onClick={handleMembership}
+                    className="mt-3 w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-violet-500"
+                  >
+                    Đăng ký gói Member
+                  </button>
+                  <p className="mt-2 text-center text-xs text-slate-400">
+                    Phim 18+ không nằm trong gói · Bán lẻ từng bộ vẫn mở song
+                    song
+                  </p>
+                </section>
+              )}
+              <MovieRow
+                title="Trong gói Member Không 18+"
+                movies={membershipMovies}
+                membershipSlugs={membershipSlugs}
+              />
               <MovieRow
                 title="Phim mới cập nhật"
                 movies={sortMovies(movies, 'updated')}
+                membershipSlugs={membershipSlugs}
               />
               {combos.length > 0 && (
                 <section
@@ -219,21 +273,35 @@ export default function Home() {
                   </div>
                 </section>
               )}
-              <MovieRow title="Phim nổi bật" movies={getFeatured(movies)} />
-              <MovieRow title="Phim miễn phí" movies={getFreeMovies(movies)} />
+              <MovieRow
+                title="Phim nổi bật"
+                movies={getFeatured(movies)}
+                membershipSlugs={membershipSlugs}
+              />
+              <MovieRow
+                title="Phim miễn phí"
+                movies={getFreeMovies(movies)}
+                membershipSlugs={membershipSlugs}
+              />
               <MovieRow
                 title="Phim 18+ · 21+"
                 movies={getAdultMovies(movies)}
+                membershipSlugs={membershipSlugs}
               />
               <MovieRow
                 title="Phim đang Vietsub"
                 movies={getSubtitlingMovies(movies)}
+                membershipSlugs={membershipSlugs}
               />
               <section className="mt-6 px-4 sm:px-6" aria-label="Tất cả phim">
                 <h2 className="text-base font-bold text-white">Tất cả phim</h2>
                 <div className="mt-3 flex flex-wrap gap-3">
                   {filtered.map((m) => (
-                    <MovieCard key={m.id} movie={m} />
+                    <MovieCard
+                      key={m.id}
+                      movie={m}
+                      inMembership={membershipSlugs.has(m.slug)}
+                    />
                   ))}
                 </div>
               </section>
