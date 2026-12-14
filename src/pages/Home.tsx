@@ -226,7 +226,8 @@ export default function Home() {
                   </p>
                   <p className="mt-1 text-sm text-slate-300">
                     Xem không giới hạn {membership.movie_slugs.length} bộ
-                    không 18+ — trị giá mua lẻ{' '}
+                    không 18+ — thêm phim mới thường xuyên. Trị giá mua
+                    lẻ hiện tại{' '}
                     {formatPrice(membership.retail_total_vnd)}.
                   </p>
                   <button
@@ -237,8 +238,8 @@ export default function Home() {
                     Đăng ký gói Member
                   </button>
                   <p className="mt-2 text-center text-xs text-slate-400">
-                    Phim 18+ không nằm trong gói · Bán lẻ từng bộ vẫn mở song
-                    song
+                    Phim 18+ không nằm trong gói · Phim mới vào gói sau 2
+                    tuần bán lẻ · Bán lẻ từng bộ vẫn mở song song
                   </p>
                 </section>
               )}
