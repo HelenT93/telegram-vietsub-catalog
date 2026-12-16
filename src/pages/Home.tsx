@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { Fragment, useMemo, useState } from 'react';
 import ComboCard from '../components/ComboCard';
 import MovieCard from '../components/MovieCard';
 import MovieRow from '../components/MovieRow';
@@ -15,7 +15,7 @@ import {
 } from '../lib/api';
 import { formatDate, formatPrice } from '../lib/format';
 import { hapticLight, isTelegram, openTelegramLink } from '../lib/telegram';
-import type { SortKey } from '../lib/types';
+import type { Membership, SortKey } from '../lib/types';
 import { useMovies } from '../lib/useMovies';
 
 const SORT_OPTIONS: { value: SortKey; label: string }[] = [
@@ -24,8 +24,30 @@ const SORT_OPTIONS: { value: SortKey; label: string }[] = [
   { value: 'episodes', label: 'Nhiều tập nhất' },
 ];
 
+/** Dòng mô tả của một gói Member trên trang chủ (phạm vi phim theo từng gói). */
+function membershipBlurb(pkg: Membership): string {
+  const scope =
+    pkg.id === 'goi-member-18'
+      ? '18+'
+      : pkg.id === 'goi-member-chung'
+        ? 'trong toàn kho'
+        : 'không 18+';
+  return `Xem không giới hạn ${pkg.movie_slugs.length} bộ ${scope} — thêm phim mới thường xuyên. Trị giá mua lẻ hiện tại ${formatPrice(pkg.retail_total_vnd)}.`;
+}
+
+/** Dòng ghi chú nhỏ dưới nút đăng ký của một gói Member. */
+function membershipFootnote(pkg: Membership): string {
+  const scope =
+    pkg.id === 'goi-member-18'
+      ? 'Chỉ phim 18+'
+      : pkg.id === 'goi-member-chung'
+        ? 'Gồm tất cả phim trong kho'
+        : 'Phim 18+ không nằm trong gói';
+  return `${scope} · Phim mới vào gói cùng lúc với bán lẻ · Bán lẻ từng bộ vẫn mở song song`;
+}
+
 export default function Home() {
-  const { movies, combos, membership, loading, error, reload } = useMovies();
+  const { movies, combos, memberships, loading, error, reload } = useMovies();
   const [query, setQuery] = useState('');
   const [genre, setGenre] = useState('all');
   const [sort, setSort] = useState<SortKey>('updated');
@@ -51,18 +73,15 @@ export default function Home() {
 
   const isSearching = query.trim() !== '' || genre !== 'all';
 
+  // Slug của mọi phim đang nằm trong bất kỳ gói Member nào (để gắn huy hiệu trên thẻ phim).
   const membershipSlugs = useMemo(
-    () => new Set(membership?.movie_slugs ?? []),
-    [membership],
-  );
-  const membershipMovies = useMemo(
-    () => getMembershipMovies(movies, membership),
-    [movies, membership],
+    () => new Set(memberships.flatMap((pkg) => pkg.movie_slugs)),
+    [memberships],
   );
 
-  const handleMembership = () => {
+  const handleMembership = (pkg: Membership) => {
     hapticLight();
-    if (membership) openTelegramLink(membership.bot_deep_link);
+    openTelegramLink(pkg.bot_deep_link);
   };
 
   return (
@@ -213,41 +232,39 @@ export default function Home() {
             </section>
           ) : (
             <>
-              {membership && (
-                <section
-                  className="mx-4 mt-6 rounded-xl bg-violet-600/15 p-4 ring-1 ring-violet-500/40 sm:mx-6"
-                  aria-label="Gói Member Không 18+"
-                >
-                  <p className="text-xs font-bold tracking-wide text-violet-300">
-                    👑 {membership.name}
-                  </p>
-                  <p className="mt-1 text-lg font-bold text-white">
-                    {formatPrice(membership.price_monthly_vnd)}/tháng
-                  </p>
-                  <p className="mt-1 text-sm text-slate-300">
-                    Xem không giới hạn {membership.movie_slugs.length} bộ
-                    không 18+ — thêm phim mới thường xuyên. Trị giá mua
-                    lẻ hiện tại{' '}
-                    {formatPrice(membership.retail_total_vnd)}.
-                  </p>
-                  <button
-                    type="button"
-                    onClick={handleMembership}
-                    className="mt-3 w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-violet-500"
+              {memberships.map((pkg) => (
+                <Fragment key={pkg.id}>
+                  <section
+                    className="mx-4 mt-6 rounded-xl bg-violet-600/15 p-4 ring-1 ring-violet-500/40 sm:mx-6"
+                    aria-label={pkg.name}
                   >
-                    Đăng ký gói Member
-                  </button>
-                  <p className="mt-2 text-center text-xs text-slate-400">
-                    Phim 18+ không nằm trong gói · Phim mới vào gói sau 2
-                    tuần bán lẻ · Bán lẻ từng bộ vẫn mở song song
-                  </p>
-                </section>
-              )}
-              <MovieRow
-                title="Trong gói Member Không 18+"
-                movies={membershipMovies}
-                membershipSlugs={membershipSlugs}
-              />
+                    <p className="text-xs font-bold tracking-wide text-violet-300">
+                      👑 {pkg.name}
+                    </p>
+                    <p className="mt-1 text-lg font-bold text-white">
+                      {formatPrice(pkg.price_monthly_vnd)}/tháng
+                    </p>
+                    <p className="mt-1 text-sm text-slate-300">
+                      {membershipBlurb(pkg)}
+                    </p>
+                    <button
+                      type="button"
+                      onClick={() => handleMembership(pkg)}
+                      className="mt-3 w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-violet-500"
+                    >
+                      Đăng ký gói Member
+                    </button>
+                    <p className="mt-2 text-center text-xs text-slate-400">
+                      {membershipFootnote(pkg)}
+                    </p>
+                  </section>
+                  <MovieRow
+                    title={`Trong gói ${pkg.name}`}
+                    movies={getMembershipMovies(movies, pkg)}
+                    membershipSlugs={membershipSlugs}
+                  />
+                </Fragment>
+              ))}
               <MovieRow
                 title="Phim mới cập nhật"
                 movies={sortMovies(movies, 'updated')}

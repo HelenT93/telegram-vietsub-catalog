@@ -5,17 +5,17 @@ import type { Combo, Membership, Movie } from './types';
 export interface UseMoviesResult {
   movies: Movie[];
   combos: Combo[];
-  membership: Membership | null;
+  memberships: Membership[];
   loading: boolean;
   error: string | null;
   reload: () => void;
 }
 
-/** Tải danh mục phim + combo + gói member một lần, kèm trạng thái loading / error để UI xử lý. */
+/** Tải danh mục phim + combo + các gói member một lần, kèm trạng thái loading / error để UI xử lý. */
 export function useMovies(): UseMoviesResult {
   const [movies, setMovies] = useState<Movie[]>([]);
   const [combos, setCombos] = useState<Combo[]>([]);
-  const [membership, setMembership] = useState<Membership | null>(null);
+  const [memberships, setMemberships] = useState<Membership[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
   const [nonce, setNonce] = useState(0);
@@ -29,7 +29,7 @@ export function useMovies(): UseMoviesResult {
         if (!cancelled) {
           setMovies(catalog.movies);
           setCombos(catalog.combos);
-          setMembership(catalog.membership);
+          setMemberships(catalog.memberships);
         }
       })
       .catch((err: unknown) => {
@@ -52,7 +52,7 @@ export function useMovies(): UseMoviesResult {
   return {
     movies,
     combos,
-    membership,
+    memberships,
     loading,
     error,
     reload: () => setNonce((n) => n + 1),

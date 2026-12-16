@@ -59,9 +59,10 @@ export interface Combo {
 }
 
 /**
- * Gói Member Không 18+ — xem không giới hạn các phim không 18+ trong gói
- * với giá tháng cố định. Chỉ có gói tháng; phim 18+ KHÔNG vào gói.
- * Dữ liệu sống trong public/data/movies.json (top-level `membership`).
+ * Một gói Member — xem không giới hạn các phim trong gói với giá tháng cố
+ * định. Chỉ có gói tháng. Có 3 gói: Không 18+, 18+ và Chung (toàn kho).
+ * Dữ liệu sống trong public/data/movies.json (top-level `memberships`,
+ * mảng các gói; khóa `membership` đơn lẻ cũ vẫn được loader chấp nhận).
  */
 export interface Membership {
   id: string;
@@ -74,8 +75,12 @@ export interface Membership {
   retail_total_vnd: number;
   /** Deep link mở bot với /start=membership. */
   bot_deep_link: string;
+  /** Ghi chú hiển thị (vd. phim mới vào gói cùng lúc với bán lẻ). */
+  note?: string;
+  /** Gói còn tăng thêm phim mới theo thời gian. */
+  grows?: boolean;
   rules: {
-    /** Phim không 18+ mới ra bán lẻ trước bao nhiêu tuần rồi mới vào gói. */
+    /** Phim mới ra bán lẻ trước bao nhiêu tuần rồi mới vào gói (0 = vào gói cùng lúc với bán lẻ). */
     new_movie_retail_first_weeks: number;
     /** Cứ từng này đồng đã mua lẻ phim trong gói thì đổi 1 tháng miễn phí. */
     prior_purchase_credit_vnd_per_month: number;

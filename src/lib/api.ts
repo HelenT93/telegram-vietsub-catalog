@@ -12,6 +12,8 @@ export type { Combo, Membership, Movie, SortKey };
 export interface MoviesPayload {
   movies: Movie[];
   combos?: Combo[];
+  /** Các gói Member (mảng). Khóa `membership` đơn lẻ cũ vẫn được chấp nhận. */
+  memberships?: Membership[];
   membership?: Membership;
 }
 
@@ -81,8 +83,8 @@ function isMembership(value: unknown): value is Membership {
 export interface Catalog {
   movies: Movie[];
   combos: Combo[];
-  /** Gói Member Không 18+; null khi file JSON chưa có mục membership. */
-  membership: Membership | null;
+  /** Các gói Member (Không 18+, 18+, Chung); rỗng khi file JSON chưa có mục memberships. */
+  memberships: Membership[];
 }
 
 /** Tải 1 lần cả phim + combo từ cùng 1 file JSON (hoặc API sau này). */
@@ -110,17 +112,24 @@ export async function loadCatalog(): Promise<Catalog> {
     ? []
     : ((data as MoviesPayload | null)?.combos ?? []);
   const combos = Array.isArray(rawCombos) ? rawCombos.filter(isCombo) : [];
-  const rawMembership: unknown = Array.isArray(data)
+  const rawMemberships: unknown = Array.isArray(data)
+    ? undefined
+    : (data as MoviesPayload | null)?.memberships;
+  const rawLegacyMembership: unknown = Array.isArray(data)
     ? undefined
     : (data as MoviesPayload | null)?.membership;
-  const membership = isMembership(rawMembership) ? rawMembership : null;
+  const memberships: Membership[] = Array.isArray(rawMemberships)
+    ? rawMemberships.filter(isMembership)
+    : isMembership(rawLegacyMembership)
+      ? [rawLegacyMembership]
+      : [];
   return {
     movies: movies.map((m) => ({
       ...m,
       poster_url: resolvePosterUrl(m.poster_url),
     })),
     combos,
-    membership,
+    memberships,
   };
 }
 
@@ -196,13 +205,20 @@ export function getAdultMovies(movies: Movie[]): Movie[] {
   return movies.filter((m) => m.is_adult);
 }
 
-/** Phim có nằm trong gói Member Không 18+ không (so theo slug). */
+/** Phim có nằm trong gói Member nào không (so theo slug). */
 export function isInMembership(
   slug: string,
-  membership: Membership | null,
+  memberships: Membership[],
 ): boolean {
-  if (!membership) return false;
-  return membership.movie_slugs.includes(slug);
+  return memberships.some((pkg) => pkg.movie_slugs.includes(slug));
+}
+
+/** Các gói Member chứa phim này (một phim có thể nằm trong nhiều gói). */
+export function getMembershipsForMovie(
+  slug: string,
+  memberships: Membership[],
+): Membership[] {
+  return memberships.filter((pkg) => pkg.movie_slugs.includes(slug));
 }
 
 /** Các phim trong gói Member, giữ đúng thứ tự slug trong dữ liệu gói. */
