@@ -35,12 +35,13 @@
     "nhat-van-khuynh-tam",
     "son-ha-va-nang-ta-deu-muon",
     "tho-phi-vuong-phi",
-    "ho-mien-vo-nguy"
+    "ho-mien-vo-nguy",
+    "gio-den-nhu-hen"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 285000,
+   "retail_total_vnd": 305000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -139,12 +140,13 @@
     "yen-tram-to-nhuyen",
     "quyen-than-chuong-tam-duong",
     "troi-nham-luong-duyen",
-    "cuong-cuoi"
+    "cuong-cuoi",
+    "gio-den-nhu-hen"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 925000,
+   "retail_total_vnd": 945000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -1380,6 +1382,30 @@
    "synopsis": "Nàng bị ép gả cho chàng — một cuộc hôn nhân cưỡng ép, đầy giằng xé. Đang ra, đã có 159 tập.",
    "title_original": "《强娶》",
    "title_vi": "Cưỡng Cưới",
+   "updated_at": "2026-12-17"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 11,
+   "episode_total": 11,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "gio-den-nhu-hen",
+   "is_adult": false,
+   "is_featured": false,
+   "poster_url": "/posters/poster-gio-den-nhu-hen.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-17",
+   "seasons": 1,
+   "slug": "gio-den-nhu-hen",
+   "status": "subtitling",
+   "synopsis": "Phim chưa chính thức phát sóng, đã có 11 tập xem trước.",
+   "title_original": "《风来如许》",
+   "title_vi": "Gió Đến Như Hẹn",
    "updated_at": "2026-12-17"
   }
  ]
