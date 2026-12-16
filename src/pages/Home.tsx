@@ -232,39 +232,6 @@ export default function Home() {
             </section>
           ) : (
             <>
-              {memberships.map((pkg) => (
-                <Fragment key={pkg.id}>
-                  <section
-                    className="mx-4 mt-6 rounded-xl bg-violet-600/15 p-4 ring-1 ring-violet-500/40 sm:mx-6"
-                    aria-label={pkg.name}
-                  >
-                    <p className="text-xs font-bold tracking-wide text-violet-300">
-                      👑 {pkg.name}
-                    </p>
-                    <p className="mt-1 text-lg font-bold text-white">
-                      {formatPrice(pkg.price_monthly_vnd)}/tháng
-                    </p>
-                    <p className="mt-1 text-sm text-slate-300">
-                      {membershipBlurb(pkg)}
-                    </p>
-                    <button
-                      type="button"
-                      onClick={() => handleMembership(pkg)}
-                      className="mt-3 w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-violet-500"
-                    >
-                      Đăng ký gói Member
-                    </button>
-                    <p className="mt-2 text-center text-xs text-slate-400">
-                      {membershipFootnote(pkg)}
-                    </p>
-                  </section>
-                  <MovieRow
-                    title={`Trong gói ${pkg.name}`}
-                    movies={getMembershipMovies(movies, pkg)}
-                    membershipSlugs={membershipSlugs}
-                  />
-                </Fragment>
-              ))}
               <MovieRow
                 title="Phim mới cập nhật"
                 movies={sortMovies(movies, 'updated')}
@@ -322,6 +289,48 @@ export default function Home() {
                     />
                   ))}
                 </div>
+              </section>
+              <section className="mt-8" aria-label="Gói Member">
+                <h2 className="px-4 text-base font-bold text-white sm:px-6">
+                  👑 Gói Member
+                </h2>
+                <p className="mt-1 px-4 text-xs text-slate-400 sm:px-6">
+                  Đăng ký gói để xem không giới hạn — phim mới vào gói cùng
+                  lúc với bán lẻ.
+                </p>
+                {memberships.map((pkg) => (
+                  <Fragment key={pkg.id}>
+                    <section
+                      className="mx-4 mt-4 rounded-xl bg-violet-600/15 p-4 ring-1 ring-violet-500/40 sm:mx-6"
+                      aria-label={pkg.name}
+                    >
+                      <p className="text-xs font-bold tracking-wide text-violet-300">
+                        {pkg.name}
+                      </p>
+                      <p className="mt-1 text-lg font-bold text-white">
+                        {formatPrice(pkg.price_monthly_vnd)}/tháng
+                      </p>
+                      <p className="mt-1 text-sm text-slate-300">
+                        {membershipBlurb(pkg)}
+                      </p>
+                      <button
+                        type="button"
+                        onClick={() => handleMembership(pkg)}
+                        className="mt-3 w-full rounded-lg bg-violet-600 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-violet-500"
+                      >
+                        Đăng ký gói Member
+                      </button>
+                      <p className="mt-2 text-center text-xs text-slate-400">
+                        {membershipFootnote(pkg)}
+                      </p>
+                    </section>
+                    <MovieRow
+                      title={`Trong gói ${pkg.name}`}
+                      movies={getMembershipMovies(movies, pkg)}
+                      membershipSlugs={membershipSlugs}
+                    />
+                  </Fragment>
+                ))}
               </section>
             </>
           )}
