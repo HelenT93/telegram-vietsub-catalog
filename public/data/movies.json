@@ -1407,6 +1407,30 @@
    "title_original": "《风来如许》",
    "title_vi": "Gió Đến Như Hẹn",
    "updated_at": "2026-12-17"
+  },
+  {
+   "access_type": "free",
+   "display_price_vnd": null,
+   "episode_released": 20,
+   "episode_total": 20,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "ngoc-nhi",
+   "is_adult": false,
+   "is_featured": false,
+   "poster_url": "/posters/poster-ngoc-nhi.webp",
+   "price_note": null,
+   "public_url": "https://t.me/+PMvRnOthbnxhMjg1",
+   "published_at": "2026-12-17",
+   "seasons": 1,
+   "slug": "ngoc-nhi",
+   "status": "ongoing",
+   "synopsis": "Nàng lấy thân làm mồi, dụ chàng vào ván cờ của mình.",
+   "title_original": "《玉饵》",
+   "title_vi": "Ngọc Nhi",
+   "updated_at": "2026-12-17"
   }
  ]
 }
