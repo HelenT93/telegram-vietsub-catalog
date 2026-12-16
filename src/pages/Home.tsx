@@ -232,6 +232,36 @@ export default function Home() {
             </section>
           ) : (
             <>
+              <div className="px-4 pt-4 sm:px-6">
+                <button
+                  type="button"
+                  onClick={() => {
+                    hapticLight();
+                    document
+                      .getElementById('goi-member')
+                      ?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                  }}
+                  className="flex w-full items-center justify-between rounded-xl bg-violet-600 px-4 py-3 text-left text-white shadow-lg transition hover:bg-violet-500"
+                  aria-label="Xem các gói Member"
+                >
+                  <span className="flex items-center gap-3">
+                    <span className="text-2xl" aria-hidden="true">
+                      👑
+                    </span>
+                    <span>
+                      <span className="block text-sm font-bold">
+                        Gói Member
+                      </span>
+                      <span className="block text-xs text-violet-100">
+                        Xem không giới hạn — từ 33.000₫/tháng
+                      </span>
+                    </span>
+                  </span>
+                  <span className="text-xl font-bold" aria-hidden="true">
+                    ›
+                  </span>
+                </button>
+              </div>
               <MovieRow
                 title="Phim mới cập nhật"
                 movies={sortMovies(movies, 'updated')}
@@ -290,7 +320,11 @@ export default function Home() {
                   ))}
                 </div>
               </section>
-              <section className="mt-8" aria-label="Gói Member">
+              <section
+                id="goi-member"
+                className="mt-8 scroll-mt-4"
+                aria-label="Gói Member"
+              >
                 <h2 className="px-4 text-base font-bold text-white sm:px-6">
                   👑 Gói Member
                 </h2>
