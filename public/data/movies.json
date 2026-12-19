@@ -36,12 +36,15 @@
     "son-ha-va-nang-ta-deu-muon",
     "tho-phi-vuong-phi",
     "ho-mien-vo-nguy",
-    "gio-den-nhu-hen"
+    "gio-den-nhu-hen",
+    "dao-hoa-lan-the",
+    "that-thua-uyen",
+    "hoa-tra-nhan-ngau"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 305000,
+   "retail_total_vnd": 365000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -49,7 +52,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-17"
+   "updated_at": "2026-12-20"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -80,12 +83,13 @@
     "yen-tram-to-nhuyen",
     "quyen-than-chuong-tam-duong",
     "troi-nham-luong-duyen",
-    "cuong-cuoi"
+    "cuong-cuoi",
+    "xuyen-thu-khe-uoc-cung-phan-dien"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 640000,
+   "retail_total_vnd": 665000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -93,7 +97,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-17"
+   "updated_at": "2026-12-20"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -141,12 +145,16 @@
     "quyen-than-chuong-tam-duong",
     "troi-nham-luong-duyen",
     "cuong-cuoi",
-    "gio-den-nhu-hen"
+    "gio-den-nhu-hen",
+    "dao-hoa-lan-the",
+    "that-thua-uyen",
+    "hoa-tra-nhan-ngau",
+    "xuyen-thu-khe-uoc-cung-phan-dien"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 945000,
+   "retail_total_vnd": 1030000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -154,7 +162,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-17"
+   "updated_at": "2026-12-20"
   }
  ],
  "movies": [
@@ -1431,6 +1439,104 @@
    "title_original": "《玉饵》",
    "title_vi": "Ngọc Nhi",
    "updated_at": "2026-12-17"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 10000,
+   "episode_released": 17,
+   "episode_total": 17,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "dao-hoa-lan-the",
+   "is_adult": false,
+   "is_featured": false,
+   "poster_url": "/posters/poster-dao-hoa-lan-the.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-20",
+   "seasons": 1,
+   "slug": "dao-hoa-lan-the",
+   "status": "ongoing",
+   "synopsis": "Vương gia mù tóc bạc được nữ chính cưu mang, chăm sóc trong cảnh nghèo khó — chàng yếu đuối, tự ti, bám lấy nàng gọi 'tỷ tỷ'. Tác giả: 不简单. Đang ra, miễn phí tới EP17; số tập chưa xác định.",
+   "title_original": "《桃花拦妻》",
+   "title_vi": "Đào Hoa Lan Thê",
+   "updated_at": "2026-12-20"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 188,
+   "episode_total": 188,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "that-thua-uyen",
+   "is_adult": false,
+   "is_featured": false,
+   "leads": "Liễu Thất Thất × Yến Tự Uyên",
+   "poster_url": "/posters/poster-that-thua-uyen.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-20",
+   "seasons": 3,
+   "slug": "that-thua-uyen",
+   "status": "ongoing",
+   "synopsis": "Mùa 3 đang ra — mùa 1 (82 tập) đã hoàn, mùa 2 (106 tập) đang ra. Tác giả: 黄豆包漫剧.",
+   "title_original": "《柒承渊》",
+   "title_vi": "Thất Thừa Uyên",
+   "updated_at": "2026-12-20"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 30000,
+   "episode_released": 461,
+   "episode_total": 461,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "hoa-tra-nhan-ngau",
+   "is_adult": false,
+   "is_featured": false,
+   "poster_url": "/posters/poster-hoa-tra-nhan-ngau.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-20",
+   "seasons": 6,
+   "slug": "hoa-tra-nhan-ngau",
+   "status": "completed",
+   "synopsis": "6 mùa, 461 tập đã hoàn thành, thêm ngoại truyện cưới Đại Hôn. Mùa 5: Thiếu Chủ Miêu Cương Vừa Tranh Vừa Đoạt. Tác giả: @鱼多多来了.",
+   "title_original": "《花茶人偶》",
+   "title_vi": "Hoa Trà Nhân Ngẫu",
+   "updated_at": "2026-12-20"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 25000,
+   "episode_released": 60,
+   "episode_total": 60,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "xuyen-thu-khe-uoc-cung-phan-dien",
+   "is_adult": true,
+   "is_featured": false,
+   "leads": "Thẩm Tích Uyên × Kỳ Uyên",
+   "poster_url": "/posters/poster-xuyen-thu-khe-uoc-cung-phan-dien.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-20",
+   "seasons": 1,
+   "slug": "xuyen-thu-khe-uoc-cung-phan-dien",
+   "status": "ongoing",
+   "synopsis": "Nàng xuyên sách, khế ước cùng phản diện. 60 tập + ngoại truyện, đang ra.",
+   "title_original": "《穿书后我非要契约反派》",
+   "title_vi": "Xuyên Thư Khế Ước Cùng Phản Diện",
+   "updated_at": "2026-12-20"
   }
  ]
 }
