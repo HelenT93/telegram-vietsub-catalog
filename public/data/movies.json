@@ -24,7 +24,6 @@
     "hoa-dan-xuan-quy",
     "co-lang-quan-thinh-tu-trong",
     "hoa-bich-ep-ta-lam-yeu-the",
-    "gap-duong-moi-biet-thiep",
     "thuyen-co-vuot-mua",
     "quyen-than-la-nguoi-trong-long-ta",
     "tam-y-chang-khong-the-giau",
@@ -35,16 +34,14 @@
     "nhat-van-khuynh-tam",
     "son-ha-va-nang-ta-deu-muon",
     "tho-phi-vuong-phi",
-    "ho-mien-vo-nguy",
     "gio-den-nhu-hen",
     "dao-hoa-lan-the",
-    "that-thua-uyen",
-    "hoa-tra-nhan-ngau"
+    "that-thua-uyen"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 365000,
+   "retail_total_vnd": 295000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -52,7 +49,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-20"
+   "updated_at": "2026-12-21"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -84,12 +81,15 @@
     "quyen-than-chuong-tam-duong",
     "troi-nham-luong-duyen",
     "cuong-cuoi",
-    "xuyen-thu-khe-uoc-cung-phan-dien"
+    "xuyen-thu-khe-uoc-cung-phan-dien",
+    "gap-duong-moi-biet-thiep",
+    "hoa-tra-nhan-ngau",
+    "ho-mien-vo-nguy"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 665000,
+   "retail_total_vnd": 740000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -97,7 +97,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-20"
+   "updated_at": "2026-12-21"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -154,7 +154,7 @@
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1030000,
+   "retail_total_vnd": 1035000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -162,7 +162,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-20"
+   "updated_at": "2026-12-21"
   }
  ],
  "movies": [
@@ -631,7 +631,7 @@
   {
    "access_type": "paid",
    "age_rating": "21+",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 0,
    "episode_total": 7,
    "genre": [
@@ -652,7 +652,7 @@
    "synopsis": "Ngoại truyện hiện đại chính thức của Cô Ngư Quy Yến, cùng cặp Từ Yến × Bạch Ngư Ngư. 7 tập, 15 phút/tập.",
    "title_original": "《顶级训犬大师》",
    "title_vi": "Huấn Khuyển Đỉnh Cấp",
-   "updated_at": "2026-11-27"
+   "updated_at": "2026-12-21"
   },
   {
    "access_type": "paid",
@@ -788,6 +788,7 @@
     "Tình cảm"
    ],
    "id": "gap-duong-moi-biet-thiep",
+   "is_adult": true,
    "is_featured": false,
    "leads": "Vinh Thiệp × Kha Miên Đường",
    "poster_url": "/posters/poster-gap-duong-moi-biet-thiep.webp",
@@ -800,7 +801,7 @@
    "synopsis": "Vinh Thiệp, người thừa kế tập đoàn tài chính, u ám và chiếm hữu, gặp Kha Miên Đường — cô gái xuyên thành bạn gái cũ phản diện của anh. Hệ thống bắt nàng đóng giả bạn gái 150 ngày rồi rời đi với 1 tỷ, nhưng chàng biết nàng hoán đổi linh hồn ngay từ đầu. Hóa ra chính chàng tạo ra hệ thống — và đã khởi động lại thế giới 3716 lần để giữ nàng ở lại.",
    "title_original": "《遇棠方知涉：被偏执大佬黏上了》",
    "title_vi": "Gặp Đường Mới Biết Thiệp",
-   "updated_at": "2026-11-22"
+   "updated_at": "2026-12-21"
   },
   {
    "access_type": "paid",
@@ -1354,7 +1355,7 @@
     "Tình cảm"
    ],
    "id": "ho-mien-vo-nguy",
-   "is_adult": false,
+   "is_adult": true,
    "is_featured": false,
    "poster_url": "/posters/poster-ho-mien-vo-nguy.webp",
    "price_note": null,
@@ -1366,7 +1367,7 @@
    "synopsis": "Nàng là hồ ly, chàng là phu quân của nàng — câu chuyện tu hành và duyên phận của hai người. Mùa 1 gồm 87 tập, đã hoàn thành.",
    "title_original": "《狐眠无危》",
    "title_vi": "Hồ Miên Vô Nguy",
-   "updated_at": "2026-12-17"
+   "updated_at": "2026-12-21"
   },
   {
    "access_type": "paid",
@@ -1499,7 +1500,7 @@
     "Tình cảm"
    ],
    "id": "hoa-tra-nhan-ngau",
-   "is_adult": false,
+   "is_adult": true,
    "is_featured": false,
    "poster_url": "/posters/poster-hoa-tra-nhan-ngau.webp",
    "price_note": null,
@@ -1511,7 +1512,7 @@
    "synopsis": "6 mùa, 461 tập đã hoàn thành, thêm ngoại truyện cưới Đại Hôn. Mùa 5: Thiếu Chủ Miêu Cương Vừa Tranh Vừa Đoạt. Tác giả: @鱼多多来了.",
    "title_original": "《花茶人偶》",
    "title_vi": "Hoa Trà Nhân Ngẫu",
-   "updated_at": "2026-12-20"
+   "updated_at": "2026-12-21"
   },
   {
    "access_type": "paid",
