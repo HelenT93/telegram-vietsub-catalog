@@ -36,12 +36,13 @@
     "tho-phi-vuong-phi",
     "gio-den-nhu-hen",
     "dao-hoa-lan-the",
-    "that-thua-uyen"
+    "that-thua-uyen",
+    "hoa-tra-nhan-ngau"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 295000,
+   "retail_total_vnd": 325000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -83,13 +84,12 @@
     "cuong-cuoi",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "gap-duong-moi-biet-thiep",
-    "hoa-tra-nhan-ngau",
     "ho-mien-vo-nguy"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 740000,
+   "retail_total_vnd": 710000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -1500,7 +1500,7 @@
     "Tình cảm"
    ],
    "id": "hoa-tra-nhan-ngau",
-   "is_adult": true,
+   "is_adult": false,
    "is_featured": false,
    "poster_url": "/posters/poster-hoa-tra-nhan-ngau.webp",
    "price_note": null,
