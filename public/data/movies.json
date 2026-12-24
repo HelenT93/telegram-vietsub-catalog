@@ -1592,6 +1592,78 @@
    "title_vi": "Giả Diện Mỹ Nhân",
    "updated_at": "2026-12-24",
    "leads": "Phi Nguyệt × Tiêu Trầm Chu"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 21,
+   "episode_total": 21,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "truc-lac-hanh-tran",
+   "is_adult": null,
+   "is_featured": false,
+   "poster_url": "/posters/poster-truc-lac-hanh-tran.jpg",
+   "price_note": null,
+   "public_url": "https://t.me/+K4_n1NJU4IJmMThl",
+   "published_at": "2026-12-24",
+   "seasons": 1,
+   "slug": "truc-lac-hanh-tran",
+   "status": "ongoing",
+   "synopsis": "Đang ra, đã có 21 tập (tính tới 24/12). Tác giả: @一只兔耳.",
+   "title_original": "《竹落衡尘》",
+   "title_vi": "Trúc Lạc Hành Trần",
+   "updated_at": "2026-12-24"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 25000,
+   "episode_released": 5,
+   "episode_total": 5,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan",
+   "is_adult": null,
+   "is_featured": false,
+   "poster_url": "/posters/poster-phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan.jpg",
+   "price_note": null,
+   "public_url": "https://t.me/+1GLGR39hKmU2YWI1",
+   "published_at": "2026-12-24",
+   "seasons": 1,
+   "slug": "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan",
+   "status": "ongoing",
+   "synopsis": "Đang ra — đã thấy tới tập 5 (tính tới 24/12), tổng số tập chưa xác định. Tác giả: jojo漫剧 (@疯王贴贴夫人你别跑). Nam chính: Phong Vương Hách Liên Hối.",
+   "title_original": "《疯王贴贴夫人你别跑》",
+   "title_vi": "Phu Nhân Đừng Chạy, Vương Gia Điên Muốn Dán Dán",
+   "updated_at": "2026-12-24"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 20,
+   "episode_total": 20,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "tram-niem-dai-khanh-tri",
+   "is_adult": null,
+   "is_featured": false,
+   "poster_url": "/posters/poster-tram-niem-dai-khanh-tri.jpg",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-24",
+   "seasons": 1,
+   "slug": "tram-niem-dai-khanh-tri",
+   "status": "ongoing",
+   "synopsis": "20 tập chính + 3 clip 续集 (ra 19–21/12). Tác giả: @小依稀easy.",
+   "title_original": "《沉念待卿知》",
+   "title_vi": "Trầm Niệm Đãi Khanh Tri",
+   "updated_at": "2026-12-24"
   }
  ]
 }
