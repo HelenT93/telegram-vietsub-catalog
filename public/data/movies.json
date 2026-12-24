@@ -37,12 +37,14 @@
     "gio-den-nhu-hen",
     "dao-hoa-lan-the",
     "that-thua-uyen",
-    "hoa-tra-nhan-ngau"
+    "hoa-tra-nhan-ngau",
+    "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
+    "gia-dien-my-nhan"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 325000,
+   "retail_total_vnd": 365000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -50,7 +52,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-21"
+   "updated_at": "2026-12-24"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -149,12 +151,14 @@
     "dao-hoa-lan-the",
     "that-thua-uyen",
     "hoa-tra-nhan-ngau",
-    "xuyen-thu-khe-uoc-cung-phan-dien"
+    "xuyen-thu-khe-uoc-cung-phan-dien",
+    "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
+    "gia-dien-my-nhan"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1035000,
+   "retail_total_vnd": 1075000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -162,7 +166,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-21"
+   "updated_at": "2026-12-24"
   }
  ],
  "movies": [
@@ -1538,6 +1542,56 @@
    "title_original": "《穿书后我非要契约反派》",
    "title_vi": "Xuyên Thư Khế Ước Cùng Phản Diện",
    "updated_at": "2026-12-20"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 0,
+   "episode_total": 189,
+   "genre": [
+    "Hiện đại",
+    "Tình cảm"
+   ],
+   "id": "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
+   "is_adult": false,
+   "is_featured": false,
+   "leads": "Ngôn Tại Khê × Tạ Lẫm",
+   "poster_url": "/posters/lao-thuc-nu-nhan-khon-tru-chi-huy-quan.jpg",
+   "price_note": null,
+   "public_url": "https://t.me/+zux6zgIYwJ9jMDVl",
+   "published_at": "2026-12-24",
+   "seasons": 1,
+   "slug": "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
+   "status": "ongoing",
+   "synopsis": "189 tập. Cặp chính: Ngôn Tại Khê × Tạ Lẫm. Tác giả: @顾承聿, nhãn 云景漫剧. Chưa ra tập 1 trên Douyin (tính tới 24/12).",
+   "title_original": "《老实女人困住指挥官》",
+   "title_vi": "Lão Thực Nữ Nhân Khốn Trụ Chỉ Huy Quan",
+   "updated_at": "2026-12-24"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 138,
+   "episode_total": 138,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "gia-dien-my-nhan",
+   "is_adult": false,
+   "is_featured": false,
+   "poster_url": "/posters/poster-gia-dien-my-nhan.jpg",
+   "price_note": null,
+   "public_url": "https://t.me/+U3rfxLsV4nQxNmU1",
+   "published_at": "2026-12-24",
+   "seasons": 1,
+   "slug": "gia-dien-my-nhan",
+   "status": "completed",
+   "synopsis": "Mùa 1 đã hoàn thành, 138 tập. Tác giả: 烬余香. Có ngoại truyện thật. 1v1/HE (theo tiểu thuyết gốc 《我靠杀夫在侯府坐稳世子妃之位》).",
+   "title_original": "《假面美人》",
+   "title_vi": "Giả Diện Mỹ Nhân",
+   "updated_at": "2026-12-24",
+   "leads": "Phi Nguyệt × Tiêu Trầm Chu"
   }
  ]
 }
