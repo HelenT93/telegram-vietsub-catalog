@@ -39,13 +39,12 @@
     "that-thua-uyen",
     "hoa-tra-nhan-ngau",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
-    "gia-dien-my-nhan",
-    "phu-quan-dai-ma-dau"
+    "gia-dien-my-nhan"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 385000,
+   "retail_total_vnd": 365000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -87,13 +86,12 @@
     "cuong-cuoi",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "gap-duong-moi-biet-thiep",
-    "ho-mien-vo-nguy",
-    "trieu-trieu-nhap-mong"
+    "ho-mien-vo-nguy"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 780000,
+   "retail_total_vnd": 750000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -155,14 +153,12 @@
     "hoa-tra-nhan-ngau",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
-    "gia-dien-my-nhan",
-    "phu-quan-dai-ma-dau",
-    "trieu-trieu-nhap-mong"
+    "gia-dien-my-nhan"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1165000,
+   "retail_total_vnd": 1115000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
