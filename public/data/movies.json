@@ -91,7 +91,7 @@
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 710000,
+   "retail_total_vnd": 750000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -99,7 +99,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-21"
+   "updated_at": "2026-12-26"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -158,7 +158,7 @@
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1075000,
+   "retail_total_vnd": 1115000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -166,7 +166,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-24"
+   "updated_at": "2026-12-26"
   }
  ],
  "movies": [
@@ -436,7 +436,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 25,
    "episode_total": 25,
    "genre": [
@@ -457,7 +457,7 @@
    "synopsis": "Cả hai cùng trọng sinh: Thẩm Thê Nguyệt mở mắt quay về đúng đêm đầu tiên gặp Thái tử Lý Thừa Uyên. Kiếp trước nàng bị trúc mã xúi giục mà dây dưa, hại Đông Cung; kiếp này nàng thề không dây dưa với chàng nữa, vậy mà chàng cứ tiến tới.",
    "title_original": "《君心如故》",
    "title_vi": "Quân Tâm Như Cố",
-   "updated_at": "2026-11-17"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
@@ -660,7 +660,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 95,
    "episode_total": 95,
    "genre": [
@@ -681,7 +681,7 @@
    "synopsis": "Góa phụ xinh đẹp Khương Bất Hỷ gả vào Đông Cung, nên duyên với Thái tử Bắc Quân Lâm lạnh lùng bị liệt. Nàng lém lỉnh, chàng mặt lạnh — mối duyên vừa cười ra nước mắt vừa ngọt đến sâu răng.",
    "title_original": "《喜临东宫》",
    "title_vi": "Hỷ Lâm Đông Cung",
-   "updated_at": "2026-11-17"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
@@ -784,7 +784,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 0,
    "episode_total": 273,
    "genre": [
@@ -805,11 +805,11 @@
    "synopsis": "Vinh Thiệp, người thừa kế tập đoàn tài chính, u ám và chiếm hữu, gặp Kha Miên Đường — cô gái xuyên thành bạn gái cũ phản diện của anh. Hệ thống bắt nàng đóng giả bạn gái 150 ngày rồi rời đi với 1 tỷ, nhưng chàng biết nàng hoán đổi linh hồn ngay từ đầu. Hóa ra chính chàng tạo ra hệ thống — và đã khởi động lại thế giới 3716 lần để giữ nàng ở lại.",
    "title_original": "《遇棠方知涉：被偏执大佬黏上了》",
    "title_vi": "Gặp Đường Mới Biết Thiệp",
-   "updated_at": "2026-12-21"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 0,
    "episode_total": 119,
    "genre": [
@@ -830,7 +830,7 @@
    "synopsis": "Phương Cẩm Ninh, nữ sinh đại học xuyên không về cổ đại, yêu thiếu niên tướng quân Tạ Dung. Chàng xuất chinh rồi báo tử; nàng bị ép gả xung hỉ cho bạn cũ của chàng là triều thần ốm yếu Tạ Vẩn. Tạ Vẩn khỏi bệnh, ôn nhu chu đáo, dần chiếm được trái tim nàng — thì đêm Trung Nguyên, Tạ Dung trở về kỳ tích nhưng mất hết ký ức. Trớ trêu thay, hai chàng là anh em ruột.",
    "title_original": "《病骨折春》",
    "title_vi": "Bệnh Cốt Chiết Xuân",
-   "updated_at": "2026-11-22"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
@@ -959,7 +959,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 0,
    "episode_total": 188,
    "genre": [
@@ -979,7 +979,7 @@
    "synopsis": "Bạo quân bị hệ thống hố hết lần này tới lần khác, nên duyên cùng Hoa Thủ.",
    "title_original": "《暴君他又被系统坑了之花手情缘》",
    "title_vi": "Bạo Quân Lại Bị Hệ Thống Hố: Hoa Thủ Tình Duyên",
-   "updated_at": "2026-11-27"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "free",
@@ -1104,7 +1104,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 88,
    "episode_total": 88,
    "genre": [
@@ -1125,7 +1125,7 @@
    "synopsis": "Bảy năm trước, nhà họ Tống gặp hỏa hoạn lớn, Bùi Tuân ôm Tống Thời ra khỏi đống xác chết rồi tự tay đưa nàng đi xa. Bảy năm sau, hai người gặp lại trong ngôi miếu hoang giữa đêm tuyết. Cả triều đình đều nói chàng giết chóc tàn nhẫn, nhưng chỉ chàng biết mình sợ nàng đói, nàng lạnh, sợ nàng chịu dù chỉ một chút ủy khuất. Xuyên suốt phim còn là tuyến Bùi Tuân hứa trả lại trong sạch cho nhà họ Tống. 2 mùa + ngoại truyện 18+.",
    "title_original": "《囚她入怀骨梅为契》",
    "title_vi": "Giam Nàng Vào Lòng — Xương Mai Làm Khế",
-   "updated_at": "2026-12-06"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
@@ -1178,7 +1178,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 0,
    "episode_total": 35,
    "genre": [
@@ -1199,7 +1199,7 @@
    "synopsis": "Lâu Kiêu × Giản Hoan — 35 tập + ngoại truyện.",
    "title_original": "《越界宠溺》",
    "title_vi": "Vượt Giới Sủng Nịnh",
-   "updated_at": "2026-12-06"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
@@ -1351,7 +1351,7 @@
   },
   {
    "access_type": "paid",
-   "display_price_vnd": 20000,
+   "display_price_vnd": 25000,
    "episode_released": 87,
    "episode_total": 87,
    "genre": [
@@ -1371,7 +1371,7 @@
    "synopsis": "Nàng là hồ ly, chàng là phu quân của nàng — câu chuyện tu hành và duyên phận của hai người. Mùa 1 gồm 87 tập, đã hoàn thành.",
    "title_original": "《狐眠无危》",
    "title_vi": "Hồ Miên Vô Nguy",
-   "updated_at": "2026-12-21"
+   "updated_at": "2026-12-26"
   },
   {
    "access_type": "paid",
