@@ -39,12 +39,13 @@
     "that-thua-uyen",
     "hoa-tra-nhan-ngau",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
-    "gia-dien-my-nhan"
+    "gia-dien-my-nhan",
+    "phu-quan-dai-ma-dau"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 365000,
+   "retail_total_vnd": 385000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -52,7 +53,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-24"
+   "updated_at": "2026-12-26"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -86,12 +87,13 @@
     "cuong-cuoi",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "gap-duong-moi-biet-thiep",
-    "ho-mien-vo-nguy"
+    "ho-mien-vo-nguy",
+    "trieu-trieu-nhap-mong"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 750000,
+   "retail_total_vnd": 780000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -153,12 +155,14 @@
     "hoa-tra-nhan-ngau",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
-    "gia-dien-my-nhan"
+    "gia-dien-my-nhan",
+    "phu-quan-dai-ma-dau",
+    "trieu-trieu-nhap-mong"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1115000,
+   "retail_total_vnd": 1165000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -1580,6 +1584,7 @@
    "id": "gia-dien-my-nhan",
    "is_adult": false,
    "is_featured": false,
+   "leads": "Phi Nguyệt × Tiêu Trầm Chu",
    "poster_url": "/posters/poster-gia-dien-my-nhan.jpg",
    "price_note": null,
    "public_url": "https://t.me/+U3rfxLsV4nQxNmU1",
@@ -1590,8 +1595,7 @@
    "synopsis": "Mùa 1 đã hoàn thành, 138 tập. Tác giả: 烬余香. Có ngoại truyện thật. 1v1/HE (theo tiểu thuyết gốc 《我靠杀夫在侯府坐稳世子妃之位》).",
    "title_original": "《假面美人》",
    "title_vi": "Giả Diện Mỹ Nhân",
-   "updated_at": "2026-12-24",
-   "leads": "Phi Nguyệt × Tiêu Trầm Chu"
+   "updated_at": "2026-12-24"
   },
   {
    "access_type": "paid",
@@ -1664,6 +1668,78 @@
    "title_original": "《沉念待卿知》",
    "title_vi": "Trầm Niệm Đãi Khanh Tri",
    "updated_at": "2026-12-24"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 80,
+   "episode_total": 80,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "phu-quan-dai-ma-dau",
+   "is_featured": false,
+   "leads": "Kỷ Phù × Phó Bất Khi",
+   "poster_url": "/posters/poster-phu-quan-dai-ma-dau.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-26",
+   "seasons": 1,
+   "slug": "phu-quan-dai-ma-dau",
+   "status": "ongoing",
+   "synopsis": "Kỷ Phù xuyên vào thế giới tu tiên, chiêu thư sinh nhu nhược Phó Bất Khi làm chồng ở rể để tránh ép hôn — không biết chàng chính là ma chủ ngàn năm ẩn mình.",
+   "title_original": "《我那柔顺可欺的夫君竟是大魔头》",
+   "title_vi": "Phu Quân Đại Ma Đầu",
+   "updated_at": "2026-12-26"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 174,
+   "episode_total": 174,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "doc-chu-xin-dung-tuong-that",
+   "is_featured": false,
+   "leads": "Tiêu Dịch Chi × Sở Yêu Yêu",
+   "poster_url": "/posters/poster-doc-chu-xin-dung-tuong-that.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-26",
+   "seasons": 2,
+   "slug": "doc-chu-xin-dung-tuong-that",
+   "status": "ongoing",
+   "synopsis": "Tiêu Dịch Chi, thái tử Lê Quốc ẩn mình dưới thân phận Đốc chủ quyền khuynh triều dã, gặp Sở Yêu Yêu. Mùa 2 phần Lê Quốc đang ra.",
+   "title_original": "《督主，别当真》",
+   "title_vi": "Đốc Chủ, Xin Đừng Tưởng Thật",
+   "updated_at": "2026-12-26"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 30000,
+   "episode_released": 134,
+   "episode_total": 134,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "trieu-trieu-nhap-mong",
+   "is_featured": false,
+   "leads": null,
+   "poster_url": "/posters/poster-trieu-trieu-nhap-mong.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2026-12-26",
+   "seasons": 1,
+   "slug": "trieu-trieu-nhap-mong",
+   "status": "ongoing",
+   "synopsis": "Chi Uyển có năng lực mộng chung với vị quyền thần lạnh lùng — hai người cùng bước vào những giấc mộng, tình cảm nảy sinh giữa mộng và thực.",
+   "title_original": "《朝朝入梦》",
+   "title_vi": "Triều Triều Nhập Mộng",
+   "updated_at": "2026-12-26"
   }
  ]
 }
