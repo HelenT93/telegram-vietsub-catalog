@@ -86,12 +86,13 @@
     "cuong-cuoi",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "gap-duong-moi-biet-thiep",
-    "ho-mien-vo-nguy"
+    "ho-mien-vo-nguy",
+    "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 750000,
+   "retail_total_vnd": 775000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -153,12 +154,13 @@
     "hoa-tra-nhan-ngau",
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
-    "gia-dien-my-nhan"
+    "gia-dien-my-nhan",
+    "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1115000,
+   "retail_total_vnd": 1140000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -1627,7 +1629,7 @@
     "Tình cảm"
    ],
    "id": "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan",
-   "is_adult": null,
+   "is_adult": true,
    "is_featured": false,
    "poster_url": "/posters/poster-phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan.jpg",
    "price_note": null,
@@ -1639,7 +1641,7 @@
    "synopsis": "Đang ra — đã thấy tới tập 5 (tính tới 24/12), tổng số tập chưa xác định. Tác giả: jojo漫剧 (@疯王贴贴夫人你别跑). Nam chính: Phong Vương Hách Liên Hối.",
    "title_original": "《疯王贴贴夫人你别跑》",
    "title_vi": "Phu Nhân Đừng Chạy, Vương Gia Điên Muốn Dán Dán",
-   "updated_at": "2026-12-24"
+   "updated_at": "2026-12-31"
   },
   {
    "access_type": "paid",
