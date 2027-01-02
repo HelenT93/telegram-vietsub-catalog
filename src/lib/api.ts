@@ -195,9 +195,10 @@ export function getFreeMovies(movies: Movie[]): Movie[] {
   return movies.filter((m) => m.access_type === 'free');
 }
 
-/** Phim đang Vietsub = chưa đủ số tập đã phát hành. */
+/** Phim đang Vietsub = phim có status 'subtitling'. Không suy từ số tập
+ * (số liệu tập trong dữ liệu đã cũ — vd phim hoàn thành vẫn ghi 19/120). */
 export function getSubtitlingMovies(movies: Movie[]): Movie[] {
-  return movies.filter((m) => m.episode_released < m.episode_total);
+  return movies.filter((m) => m.status === 'subtitling');
 }
 
 /** Phim 18+ / 21+ = phim gắn cờ is_adult (badge 18+ mặc định, 21+ khi có age_rating). */

@@ -29,22 +29,22 @@ export function formatPriceLabel(movie: PriceFields): string {
   return `${formatPrice(movie.display_price_vnd)}${note}`;
 }
 
-/** "12/16 tập". */
-export function formatEpisodes(released: number, total: number): string {
-  return `${released}/${total} tập`;
-}
-
 /**
- * Nhãn số tập hiển thị trên thẻ phim + trang chi tiết. Phim hoàn thành
- * mới hiện tổng số tập ("250 tập"); phim chưa xong chỉ hiện "Đang ra"
- * (không hiện "đã dịch/tổng tập" gây lú — vd "0/82 tập" đọc như phim
- * chỉ có 82 tập mà chưa dịch tập nào).
+ * Nhãn trạng thái hiển thị trên thẻ phim + trang chi tiết. Chỉ có 2 nhãn
+ * (lệnh Helen 02/01/2027): phim hoàn thành -> "Hoàn thành", còn lại
+ * (đang ra / đang Vietsub) -> "Đang ra". Không hiện số tập ở bất cứ đâu
+ * (số liệu tập trong dữ liệu đã cũ, gây lú — vd "0/82 tập").
  */
-export function episodeCountLabel(
-  movie: Pick<Movie, 'status' | 'episode_total'>,
-): string {
-  if (movie.status === 'completed') return `${movie.episode_total} tập`;
-  return 'Đang ra';
+export function statusLabel(status: MovieStatus): string {
+  switch (status) {
+    case 'completed':
+      return 'Hoàn thành';
+    case 'ongoing':
+    case 'subtitling':
+      return 'Đang ra';
+    default:
+      return status;
+  }
 }
 
 /** 1 -> "Mùa 1"; 2 -> "2 mùa". */
@@ -64,21 +64,6 @@ export function seasonLabel(
   if (movie.season_number && movie.season_number > 0)
     return `Mùa ${movie.season_number}`;
   return formatSeasons(movie.seasons);
-}
-
-/** Trạng thái phim -> nhãn tiếng Việt. Chỉ phim hoàn thành mới là "Hoàn thành";
- * phim chưa xong đều là "Đang cập nhập". */
-export function statusLabel(status: MovieStatus): string {
-  switch (status) {
-    case 'completed':
-      return 'Hoàn thành';
-    case 'ongoing':
-      return 'Đang cập nhập';
-    case 'subtitling':
-      return 'Đang Vietsub';
-    default:
-      return status;
-  }
 }
 
 /** "2026-11-16" -> "16/11/2026". Trả lại chuỗi gốc nếu không parse được. */

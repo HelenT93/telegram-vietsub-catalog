@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { getMembershipsForMovie, getMovieBySlug, isInMembership } from '../lib/api';
-import { episodeCountLabel, formatPrice, formatPriceLabel, seasonLabel, statusLabel } from '../lib/format';
+import { formatPrice, formatPriceLabel, seasonLabel, statusLabel } from '../lib/format';
 import {
   buildAdminContactUrl,
   getWebApp,
@@ -180,9 +180,9 @@ export default function MovieDetail() {
               </div>
               <dl className="mt-4 space-y-1.5 text-sm">
                 <div className="flex gap-2">
-                  <dt className="w-28 shrink-0 text-slate-400">Số tập</dt>
+                  <dt className="w-28 shrink-0 text-slate-400">Trạng thái</dt>
                   <dd className="font-medium text-white">
-                    {episodeCountLabel(movie)}
+                    {statusLabel(movie.status)}
                   </dd>
                 </div>
                 <div className="flex gap-2">

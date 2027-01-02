@@ -1,8 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
-  episodeCountLabel,
   formatDate,
-  formatEpisodes,
   formatPrice,
   formatPriceLabel,
   formatSeasons,
@@ -69,33 +67,6 @@ describe('formatPrice', () => {
   });
 });
 
-describe('formatEpisodes', () => {
-  it('hiển thị dạng "đã phát/tổng tập"', () => {
-    expect(formatEpisodes(12, 16)).toBe('12/16 tập');
-    expect(formatEpisodes(24, 24)).toBe('24/24 tập');
-  });
-});
-
-describe('episodeCountLabel', () => {
-  it('phim hoàn thành hiện tổng số tập', () => {
-    expect(
-      episodeCountLabel({ status: 'completed', episode_total: 250 }),
-    ).toBe('250 tập');
-    expect(
-      episodeCountLabel({ status: 'completed', episode_total: 124 }),
-    ).toBe('124 tập');
-  });
-
-  it('phim chưa xong chỉ hiện "Đang ra", không hiện số tập', () => {
-    expect(
-      episodeCountLabel({ status: 'ongoing', episode_total: 151 }),
-    ).toBe('Đang ra');
-    expect(
-      episodeCountLabel({ status: 'subtitling', episode_total: 82 }),
-    ).toBe('Đang ra');
-  });
-});
-
 describe('formatSeasons', () => {
   it('1 mùa hiển thị "Mùa 1", nhiều mùa hiển thị "N mùa"', () => {
     expect(formatSeasons(1)).toBe('Mùa 1');
@@ -117,10 +88,10 @@ describe('seasonLabel', () => {
 });
 
 describe('statusLabel', () => {
-  it('dịch trạng thái sang nhãn tiếng Việt', () => {
+  it('chỉ có 2 nhãn: "Hoàn thành" hoặc "Đang ra", không hiện số tập', () => {
     expect(statusLabel('completed')).toBe('Hoàn thành');
-    expect(statusLabel('ongoing')).toBe('Đang cập nhập');
-    expect(statusLabel('subtitling')).toBe('Đang Vietsub');
+    expect(statusLabel('ongoing')).toBe('Đang ra');
+    expect(statusLabel('subtitling')).toBe('Đang ra');
   });
 });
 

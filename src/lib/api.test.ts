@@ -163,9 +163,8 @@ describe('section helpers', () => {
     ]);
   });
 
-  it('getSubtitlingMovies lấy phim chưa đủ tập', () => {
+  it('getSubtitlingMovies chỉ lấy phim có status subtitling (không suy từ số tập)', () => {
     expect(getSubtitlingMovies(SAMPLE).map((m) => m.slug)).toEqual([
-      'quan-ca-phe-cuoi-pho',
       'hanh-tinh-lang-quen',
     ]);
   });

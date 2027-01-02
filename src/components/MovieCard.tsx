@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { episodeCountLabel, formatPriceLabel, seasonLabel, statusLabel } from '../lib/format';
+import { formatPriceLabel, seasonLabel, statusLabel } from '../lib/format';
 import { hapticLight } from '../lib/telegram';
 import type { Movie } from '../lib/types';
 
@@ -23,7 +23,7 @@ export default function MovieCard({
       to={`/movie/${movie.slug}`}
       onClick={hapticLight}
       className="group block w-36 shrink-0 overflow-hidden rounded-xl bg-slate-800/60 ring-1 ring-white/10 transition hover:ring-white/30 sm:w-44"
-      aria-label={`${movie.title_vi} — ${episodeCountLabel(movie)}`}
+      aria-label={`${movie.title_vi} — ${statusLabel(movie.status)}`}
     >
       <div className="relative aspect-[2/3] overflow-hidden bg-slate-900">
         <img
@@ -63,7 +63,7 @@ export default function MovieCard({
         </p>
         <p className="mt-1 text-xs font-medium text-slate-300">
           {seasonLabel(movie)} ·{' '}
-          {episodeCountLabel(movie)}
+          {statusLabel(movie.status)}
         </p>
         {inMembership && (
           <p className="mt-1.5">

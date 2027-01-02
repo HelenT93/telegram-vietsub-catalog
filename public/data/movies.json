@@ -39,12 +39,13 @@
     "that-thua-uyen",
     "hoa-tra-nhan-ngau",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
-    "gia-dien-my-nhan"
+    "gia-dien-my-nhan",
+    "hau-gia-di-the-khach-khanh"
    ],
    "name": "Gói Member Không 18+",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 33000,
-   "retail_total_vnd": 365000,
+   "retail_total_vnd": 385000,
    "rules": {
     "adult_excluded": true,
     "expire_revokes_access": true,
@@ -52,7 +53,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -87,12 +88,13 @@
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "gap-duong-moi-biet-thiep",
     "ho-mien-vo-nguy",
-    "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan"
+    "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan",
+    "trieu-trieu-nhap-mong"
    ],
    "name": "Gói Member 18+",
    "note": "Thư viện gói 18+ tăng dần — phim 18+ mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 69000,
-   "retail_total_vnd": 775000,
+   "retail_total_vnd": 805000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -100,7 +102,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
   },
   {
    "bot_deep_link": "https://t.me/nienkhaitocam_khophimvietsub_bot?start=membership",
@@ -155,12 +157,14 @@
     "xuyen-thu-khe-uoc-cung-phan-dien",
     "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
     "gia-dien-my-nhan",
-    "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan"
+    "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan",
+    "trieu-trieu-nhap-mong",
+    "hau-gia-di-the-khach-khanh"
    ],
    "name": "Gói Member Chung",
    "note": "Thư viện gói tăng dần — phim mới vào gói cùng lúc với bán lẻ.",
    "price_monthly_vnd": 89000,
-   "retail_total_vnd": 1140000,
+   "retail_total_vnd": 1190000,
    "rules": {
     "adult_excluded": false,
     "expire_revokes_access": true,
@@ -168,7 +172,7 @@
     "prior_purchase_credit_max_months": 3,
     "prior_purchase_credit_vnd_per_month": 33000
    },
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
   }
  ],
  "movies": [
@@ -237,11 +241,11 @@
    "season_number": 2,
    "seasons": 1,
    "slug": "huong-trong-man-truong-mua-2",
-   "status": "subtitling",
+   "status": "completed",
    "synopsis": "Mùa 2 của Hương Trong Màn Trướng — có phí 20.000 ₫/mùa. Mùa 2 gồm 135 tập, chưa dịch.",
    "title_original": "《帐中香》第二季",
    "title_vi": "Hương Trong Màn Trướng — Mùa 2",
-   "updated_at": "2026-12-01"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "free",
@@ -579,11 +583,11 @@
    "published_at": "2026-11-16",
    "seasons": 2,
    "slug": "thien-vi-mat-kiem-soat",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Ba năm trước, họ chia tay vì một hiểu lầm. Ba năm sau, cô trở về Bắc Kinh để đòi lại quyền thừa kế — và một cú ngã đã xóa sạch ký ức của cô ở Luân Đôn. Người đàn ông từng là tất cả của cô đứng trước mặt, cô lại không nhớ anh là ai.",
    "title_original": "《偏爱失控》",
    "title_vi": "Thiên Vị Mất Kiểm Soát",
-   "updated_at": "2026-11-27"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -654,11 +658,11 @@
    "published_at": "2026-11-16",
    "seasons": 1,
    "slug": "huan-khuyen-dinh-cap",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Ngoại truyện hiện đại chính thức của Cô Ngư Quy Yến, cùng cặp Từ Yến × Bạch Ngư Ngư. 7 tập, 15 phút/tập.",
    "title_original": "《顶级训犬大师》",
    "title_vi": "Huấn Khuyển Đỉnh Cấp",
-   "updated_at": "2026-12-21"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -728,11 +732,11 @@
    "published_at": "2026-11-19",
    "seasons": 1,
    "slug": "hoa-bich-ep-ta-lam-yeu-the",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Khương Ly bị đoạt mất thanh bạch, lại bị ép làm yêu thê của Thẩm Nhạn Thanh.",
    "title_original": "《画壁之夺我清白之身逼我为妖妇》",
    "title_vi": "Họa Bích: Ép Ta Làm Yêu Thê",
-   "updated_at": "2026-11-19"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -753,11 +757,11 @@
    "published_at": "2026-11-19",
    "seasons": 1,
    "slug": "si-nhiem-quan-tam",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Lâm Chỉ, con gái trưởng nhà quan, bị lừa uống độc \"triền tình ti\" — độc tình phát tác theo đợt, cần người giúp xoa dịu — nên duyên với Tạ Lăng, thế tử Vĩnh An ngoài lạnh trong ấm, tính chiếm hữu. Có tiểu thuyết cùng tên.",
    "title_original": "《丝染君心》",
    "title_vi": "Si Nhiệm Quân Tâm",
-   "updated_at": "2026-12-01"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "free",
@@ -803,11 +807,11 @@
    "published_at": "2026-11-22",
    "seasons": 3,
    "slug": "gap-duong-moi-biet-thiep",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Vinh Thiệp, người thừa kế tập đoàn tài chính, u ám và chiếm hữu, gặp Kha Miên Đường — cô gái xuyên thành bạn gái cũ phản diện của anh. Hệ thống bắt nàng đóng giả bạn gái 150 ngày rồi rời đi với 1 tỷ, nhưng chàng biết nàng hoán đổi linh hồn ngay từ đầu. Hóa ra chính chàng tạo ra hệ thống — và đã khởi động lại thế giới 3716 lần để giữ nàng ở lại.",
    "title_original": "《遇棠方知涉：被偏执大佬黏上了》",
    "title_vi": "Gặp Đường Mới Biết Thiệp",
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -879,11 +883,11 @@
    "published_at": "2026-11-22",
    "seasons": 1,
    "slug": "cong-chua-canh-vang",
-   "status": "subtitling",
+   "status": "completed",
    "synopsis": "Đại Huyền có một vị Trưởng công chúa nắm quyền nhiếp chính — Lý Thất Chiêu, đẹp, độc, không ai dám chọc. Và một vị trấn quốc đại tướng quân — Tiêu Từ Tầm, lạnh lùng, trung thành, chỉ biết nghe lệnh. Một vụ ám sát trên thuyền hoa kéo hai người vào cùng một ván cờ: nàng trêu chọc, chàng nhẫn nhịn; triều đình đấu đá, hôn ước ràng buộc, thuốc độc và âm mưu giăng khắp nơi. Song cường đối đầu — ai sẽ là người động lòng trước?",
    "title_original": "《金枝不野》",
    "title_vi": "Cành Vàng Chẳng Hoang",
-   "updated_at": "2026-11-26"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -929,11 +933,11 @@
    "published_at": "2026-11-26",
    "seasons": 1,
    "slug": "thai-pho-nang-khong-ngoan",
-   "status": "subtitling",
+   "status": "completed",
    "synopsis": "Khương Chiêu, nữ Thái phó giả nam vào triều, gặp lại thanh mai trúc mã Bùi Tịch Liên — người đã bỏ nàng lúc trúng cổ độc — và Thái tử Thẩm Hoài Lẫm, người cứu nàng trong đêm mưa.",
    "title_original": "《太傅她不乖》",
    "title_vi": "Thái Phó Nàng Không Ngoan",
-   "updated_at": "2026-11-26"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -977,11 +981,11 @@
    "published_at": "2026-11-27",
    "seasons": 1,
    "slug": "bao-quan-hoa-thu-tinh-duyen",
-   "status": "subtitling",
+   "status": "completed",
    "synopsis": "Bạo quân bị hệ thống hố hết lần này tới lần khác, nên duyên cùng Hoa Thủ.",
    "title_original": "《暴君他又被系统坑了之花手情缘》",
    "title_vi": "Bạo Quân Lại Bị Hệ Thống Hố: Hoa Thủ Tình Duyên",
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "free",
@@ -1098,11 +1102,11 @@
    "published_at": "2026-12-06",
    "seasons": 2,
    "slug": "vi-nang-ma-noi",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Ôn Chước, quận chúa điên của Túc Ninh Hầu phủ, phụng chỉ gả cho thế tử câm Mặc Hàn Ngọc. Đêm tân hôn nàng phát hiện phu quân không thật sự câm, chỉ trúng kịch độc nên không nói được. Nàng ngang tàng đanh đá lại cuồng bảo vệ chồng, cãi tay đôi với trưởng bối trong phủ, vì yêu mà đại náo triều đình; chàng tuy miệng không nói được, lại dùng hành động để bảo vệ nàng. Mùa 2 ra mắt 11/12/2026.",
    "title_original": "《哑巴世子被疯妻气得会说话了》",
    "title_vi": "Vì Nàng Mà Nói",
-   "updated_at": "2026-12-06"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -1197,11 +1201,11 @@
    "published_at": "2026-12-06",
    "seasons": 1,
    "slug": "vuot-gioi-sung-ninh",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Lâu Kiêu × Giản Hoan — 35 tập + ngoại truyện.",
    "title_original": "《越界宠溺》",
    "title_vi": "Vượt Giới Sủng Nịnh",
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "paid",
@@ -1417,11 +1421,11 @@
    "published_at": "2026-12-17",
    "seasons": 1,
    "slug": "gio-den-nhu-hen",
-   "status": "subtitling",
+   "status": "ongoing",
    "synopsis": "Phim chưa chính thức phát sóng, đã có 11 tập xem trước.",
    "title_original": "《风来如许》",
    "title_vi": "Gió Đến Như Hẹn",
-   "updated_at": "2026-12-17"
+   "updated_at": "2027-01-02"
   },
   {
    "access_type": "free",
@@ -1560,7 +1564,7 @@
    "leads": "Ngôn Tại Khê × Tạ Lẫm",
    "poster_url": "/posters/lao-thuc-nu-nhan-khon-tru-chi-huy-quan.jpg",
    "price_note": null,
-   "public_url": "https://t.me/+zux6zgIYwJ9jMDVl",
+   "public_url": null,
    "published_at": "2026-12-24",
    "seasons": 1,
    "slug": "lao-thuc-nu-nhan-khon-tru-chi-huy-quan",
@@ -1585,7 +1589,7 @@
    "leads": "Phi Nguyệt × Tiêu Trầm Chu",
    "poster_url": "/posters/poster-gia-dien-my-nhan.jpg",
    "price_note": null,
-   "public_url": "https://t.me/+U3rfxLsV4nQxNmU1",
+   "public_url": null,
    "published_at": "2026-12-24",
    "seasons": 1,
    "slug": "gia-dien-my-nhan",
@@ -1609,7 +1613,7 @@
    "is_featured": false,
    "poster_url": "/posters/poster-truc-lac-hanh-tran.jpg",
    "price_note": null,
-   "public_url": "https://t.me/+K4_n1NJU4IJmMThl",
+   "public_url": null,
    "published_at": "2026-12-24",
    "seasons": 1,
    "slug": "truc-lac-hanh-tran",
@@ -1633,7 +1637,7 @@
    "is_featured": false,
    "poster_url": "/posters/poster-phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan.jpg",
    "price_note": null,
-   "public_url": "https://t.me/+1GLGR39hKmU2YWI1",
+   "public_url": null,
    "published_at": "2026-12-24",
    "seasons": 1,
    "slug": "phu-nhan-dung-chay-vuong-gia-dien-muon-dan-dan",
@@ -1737,7 +1741,55 @@
    "synopsis": "Chi Uyển có năng lực mộng chung với vị quyền thần lạnh lùng — hai người cùng bước vào những giấc mộng, tình cảm nảy sinh giữa mộng và thực.",
    "title_original": "《朝朝入梦》",
    "title_vi": "Triều Triều Nhập Mộng",
-   "updated_at": "2026-12-26"
+   "updated_at": "2027-01-02"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 191,
+   "episode_total": 191,
+   "genre": [
+    "Cổ trang",
+    "Tình cảm"
+   ],
+   "id": "hau-gia-di-the-khach-khanh",
+   "is_featured": false,
+   "leads": "沈知九 × 慕时衍",
+   "poster_url": "/posters/poster-hau-gia-di-the-khach-khanh.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2027-01-02",
+   "seasons": 2,
+   "slug": "hau-gia-di-the-khach-khanh",
+   "status": "ongoing",
+   "synopsis": "沈知九 × 慕时衍. Mùa 1 gồm 106 tập đã hoàn thành; mùa 2 đang ra.",
+   "title_original": "《侯爷的异世客卿》",
+   "title_vi": "Hầu Gia Dị Thế Khách Khanh",
+   "updated_at": "2027-01-02"
+  },
+  {
+   "access_type": "paid",
+   "display_price_vnd": 20000,
+   "episode_released": 0,
+   "episode_total": 0,
+   "genre": [
+    "Hiện đại",
+    "Tình cảm"
+   ],
+   "id": "moc-di-thanh-chu",
+   "is_featured": false,
+   "leads": null,
+   "poster_url": "/posters/poster-moc-di-thanh-chu.webp",
+   "price_note": null,
+   "public_url": null,
+   "published_at": "2027-01-02",
+   "seasons": 1,
+   "slug": "moc-di-thanh-chu",
+   "status": "ongoing",
+   "synopsis": "Phim hiện đại.",
+   "title_original": "《木已成舟》",
+   "title_vi": "Mộc Dĩ Thành Chu",
+   "updated_at": "2027-01-02"
   }
  ]
 }
